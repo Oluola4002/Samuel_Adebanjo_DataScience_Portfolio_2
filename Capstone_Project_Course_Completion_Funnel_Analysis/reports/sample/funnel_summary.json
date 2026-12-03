@@ -1,0 +1,900 @@
+{
+  "config": {
+    "cohort_scope": "active_at_start",
+    "window_mode": "normalized_pct",
+    "enforce_monotonic_gating": true,
+    "include_banked_assessments": false
+  },
+  "audit": {
+    "total_enrollments": 880,
+    "unique_students": 874,
+    "multi_course_enrollments": 6,
+    "missing_registration_dates": 0,
+    "pre_start_unregistrations": 65,
+    "withdrawn_without_unreg_date": 1,
+    "unreg_date_without_withdrawn": 0,
+    "banked_assessment_rows": 84,
+    "learners_with_banked_assessments": 23,
+    "zero_vle_click_enrollments": 82,
+    "out_of_order_milestone_learners": 13
+  },
+  "stages": [
+    {
+      "stage_order": 1,
+      "stage_key": "enrolled",
+      "stage_label": "1. Enrolled",
+      "count": 815,
+      "cohort_size": 815,
+      "top_of_funnel_rate": 1.0,
+      "top_ci_low": 0.9953,
+      "top_ci_high": 1.0,
+      "step_to_step_rate": 1.0,
+      "step_ci_low": 1.0,
+      "step_ci_high": 1.0,
+      "drop_off_count": 0,
+      "drop_off_pct_of_prev": 0.0
+    },
+    {
+      "stage_order": 2,
+      "stage_key": "activated",
+      "stage_label": "2. Activated (Onboarding VLE)",
+      "count": 774,
+      "cohort_size": 815,
+      "top_of_funnel_rate": 0.9497,
+      "top_ci_low": 0.9325,
+      "top_ci_high": 0.9627,
+      "step_to_step_rate": 0.9497,
+      "step_ci_low": 0.9325,
+      "step_ci_high": 0.9627,
+      "drop_off_count": 41,
+      "drop_off_pct_of_prev": 0.0503
+    },
+    {
+      "stage_order": 3,
+      "stage_key": "early_engaged",
+      "stage_label": "3. Early Momentum (VLE + Early Assessment)",
+      "count": 670,
+      "cohort_size": 815,
+      "top_of_funnel_rate": 0.8221,
+      "top_ci_low": 0.7943,
+      "top_ci_high": 0.8468,
+      "step_to_step_rate": 0.8656,
+      "step_ci_low": 0.8398,
+      "step_ci_high": 0.8879,
+      "drop_off_count": 104,
+      "drop_off_pct_of_prev": 0.1344
+    },
+    {
+      "stage_order": 4,
+      "stage_key": "mid_retained",
+      "stage_label": "4. Mid-Course Milestone",
+      "count": 557,
+      "cohort_size": 815,
+      "top_of_funnel_rate": 0.6834,
+      "top_ci_low": 0.6507,
+      "top_ci_high": 0.7144,
+      "step_to_step_rate": 0.8313,
+      "step_ci_low": 0.8011,
+      "step_ci_high": 0.8578,
+      "drop_off_count": 113,
+      "drop_off_pct_of_prev": 0.1687
+    },
+    {
+      "stage_order": 5,
+      "stage_key": "late_retained",
+      "stage_label": "5. Late-Course Persistence",
+      "count": 500,
+      "cohort_size": 815,
+      "top_of_funnel_rate": 0.6135,
+      "top_ci_low": 0.5796,
+      "top_ci_high": 0.6463,
+      "step_to_step_rate": 0.8977,
+      "step_ci_low": 0.8697,
+      "step_ci_high": 0.9202,
+      "drop_off_count": 57,
+      "drop_off_pct_of_prev": 0.1023
+    },
+    {
+      "stage_order": 6,
+      "stage_key": "completed",
+      "stage_label": "6. Completed (Pass / Distinction)",
+      "count": 419,
+      "cohort_size": 815,
+      "top_of_funnel_rate": 0.5141,
+      "top_ci_low": 0.4798,
+      "top_ci_high": 0.5483,
+      "step_to_step_rate": 0.838,
+      "step_ci_low": 0.8031,
+      "step_ci_high": 0.8677,
+      "drop_off_count": 81,
+      "drop_off_pct_of_prev": 0.162
+    }
+  ],
+  "module_segments": [
+    {
+      "segment_dimension": "code_module",
+      "segment_value": "DDD",
+      "cohort_size": 145,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 145,
+        "activated": 137,
+        "early_engaged": 121,
+        "mid_retained": 94,
+        "late_retained": 83,
+        "completed": 65
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9448,
+        "early_engaged": 0.8345,
+        "mid_retained": 0.6483,
+        "late_retained": 0.5724,
+        "completed": 0.4483
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9448,
+        "early_engaged": 0.8832,
+        "mid_retained": 0.7769,
+        "late_retained": 0.883,
+        "completed": 0.7831
+      },
+      "completion_rate": 0.4483,
+      "completion_ci_low": 0.3697,
+      "completion_ci_high": 0.5295,
+      "biggest_drop_transition": "3. Early Momentum (VLE + Early Assessment) -> 4. Mid-Course Milestone",
+      "biggest_drop_pct": 0.2231
+    },
+    {
+      "segment_dimension": "code_module",
+      "segment_value": "FFF",
+      "cohort_size": 149,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 149,
+        "activated": 146,
+        "early_engaged": 118,
+        "mid_retained": 93,
+        "late_retained": 81,
+        "completed": 68
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9799,
+        "early_engaged": 0.7919,
+        "mid_retained": 0.6242,
+        "late_retained": 0.5436,
+        "completed": 0.4564
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9799,
+        "early_engaged": 0.8082,
+        "mid_retained": 0.7881,
+        "late_retained": 0.871,
+        "completed": 0.8395
+      },
+      "completion_rate": 0.4564,
+      "completion_ci_low": 0.3785,
+      "completion_ci_high": 0.5364,
+      "biggest_drop_transition": "3. Early Momentum (VLE + Early Assessment) -> 4. Mid-Course Milestone",
+      "biggest_drop_pct": 0.2119
+    },
+    {
+      "segment_dimension": "code_module",
+      "segment_value": "CCC",
+      "cohort_size": 69,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 69,
+        "activated": 69,
+        "early_engaged": 58,
+        "mid_retained": 40,
+        "late_retained": 37,
+        "completed": 32
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 1.0,
+        "early_engaged": 0.8406,
+        "mid_retained": 0.5797,
+        "late_retained": 0.5362,
+        "completed": 0.4638
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 1.0,
+        "early_engaged": 0.8406,
+        "mid_retained": 0.6897,
+        "late_retained": 0.925,
+        "completed": 0.8649
+      },
+      "completion_rate": 0.4638,
+      "completion_ci_low": 0.3511,
+      "completion_ci_high": 0.5802,
+      "biggest_drop_transition": "3. Early Momentum (VLE + Early Assessment) -> 4. Mid-Course Milestone",
+      "biggest_drop_pct": 0.3103
+    },
+    {
+      "segment_dimension": "code_module",
+      "segment_value": "BBB",
+      "cohort_size": 137,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 137,
+        "activated": 123,
+        "early_engaged": 111,
+        "mid_retained": 90,
+        "late_retained": 84,
+        "completed": 71
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.8978,
+        "early_engaged": 0.8102,
+        "mid_retained": 0.6569,
+        "late_retained": 0.6131,
+        "completed": 0.5182
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.8978,
+        "early_engaged": 0.9024,
+        "mid_retained": 0.8108,
+        "late_retained": 0.9333,
+        "completed": 0.8452
+      },
+      "completion_rate": 0.5182,
+      "completion_ci_low": 0.4352,
+      "completion_ci_high": 0.6003,
+      "biggest_drop_transition": "3. Early Momentum (VLE + Early Assessment) -> 4. Mid-Course Milestone",
+      "biggest_drop_pct": 0.1892
+    },
+    {
+      "segment_dimension": "code_module",
+      "segment_value": "EEE",
+      "cohort_size": 117,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 117,
+        "activated": 113,
+        "early_engaged": 97,
+        "mid_retained": 84,
+        "late_retained": 71,
+        "completed": 61
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9658,
+        "early_engaged": 0.8291,
+        "mid_retained": 0.7179,
+        "late_retained": 0.6068,
+        "completed": 0.5214
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9658,
+        "early_engaged": 0.8584,
+        "mid_retained": 0.866,
+        "late_retained": 0.8452,
+        "completed": 0.8592
+      },
+      "completion_rate": 0.5214,
+      "completion_ci_low": 0.4316,
+      "completion_ci_high": 0.6098,
+      "biggest_drop_transition": "4. Mid-Course Milestone -> 5. Late-Course Persistence",
+      "biggest_drop_pct": 0.1548
+    },
+    {
+      "segment_dimension": "code_module",
+      "segment_value": "GGG",
+      "cohort_size": 119,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 119,
+        "activated": 107,
+        "early_engaged": 90,
+        "mid_retained": 85,
+        "late_retained": 79,
+        "completed": 67
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.8992,
+        "early_engaged": 0.7563,
+        "mid_retained": 0.7143,
+        "late_retained": 0.6639,
+        "completed": 0.563
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.8992,
+        "early_engaged": 0.8411,
+        "mid_retained": 0.9444,
+        "late_retained": 0.9294,
+        "completed": 0.8481
+      },
+      "completion_rate": 0.563,
+      "completion_ci_low": 0.4733,
+      "completion_ci_high": 0.6488,
+      "biggest_drop_transition": "2. Activated (Onboarding VLE) -> 3. Early Momentum (VLE + Early Assessment)",
+      "biggest_drop_pct": 0.1589
+    },
+    {
+      "segment_dimension": "code_module",
+      "segment_value": "AAA",
+      "cohort_size": 79,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 79,
+        "activated": 79,
+        "early_engaged": 75,
+        "mid_retained": 71,
+        "late_retained": 65,
+        "completed": 55
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 1.0,
+        "early_engaged": 0.9494,
+        "mid_retained": 0.8987,
+        "late_retained": 0.8228,
+        "completed": 0.6962
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 1.0,
+        "early_engaged": 0.9494,
+        "mid_retained": 0.9467,
+        "late_retained": 0.9155,
+        "completed": 0.8462
+      },
+      "completion_rate": 0.6962,
+      "completion_ci_low": 0.5877,
+      "completion_ci_high": 0.7866,
+      "biggest_drop_transition": "5. Late-Course Persistence -> 6. Completed (Pass / Distinction)",
+      "biggest_drop_pct": 0.1538
+    }
+  ],
+  "intake_segments": [
+    {
+      "segment_dimension": "intake_season",
+      "segment_value": "B (Feb)",
+      "cohort_size": 329,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 329,
+        "activated": 307,
+        "early_engaged": 262,
+        "mid_retained": 212,
+        "late_retained": 191,
+        "completed": 151
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9331,
+        "early_engaged": 0.7964,
+        "mid_retained": 0.6444,
+        "late_retained": 0.5805,
+        "completed": 0.459
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9331,
+        "early_engaged": 0.8534,
+        "mid_retained": 0.8092,
+        "late_retained": 0.9009,
+        "completed": 0.7906
+      },
+      "completion_rate": 0.459,
+      "completion_ci_low": 0.4059,
+      "completion_ci_high": 0.513,
+      "biggest_drop_transition": "5. Late-Course Persistence -> 6. Completed (Pass / Distinction)",
+      "biggest_drop_pct": 0.2094
+    },
+    {
+      "segment_dimension": "intake_season",
+      "segment_value": "J (Oct)",
+      "cohort_size": 486,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 486,
+        "activated": 467,
+        "early_engaged": 408,
+        "mid_retained": 345,
+        "late_retained": 309,
+        "completed": 268
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9609,
+        "early_engaged": 0.8395,
+        "mid_retained": 0.7099,
+        "late_retained": 0.6358,
+        "completed": 0.5514
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9609,
+        "early_engaged": 0.8737,
+        "mid_retained": 0.8456,
+        "late_retained": 0.8957,
+        "completed": 0.8673
+      },
+      "completion_rate": 0.5514,
+      "completion_ci_low": 0.507,
+      "completion_ci_high": 0.5951,
+      "biggest_drop_transition": "3. Early Momentum (VLE + Early Assessment) -> 4. Mid-Course Milestone",
+      "biggest_drop_pct": 0.1544
+    }
+  ],
+  "education_segments": [
+    {
+      "segment_dimension": "highest_education",
+      "segment_value": "No Formal quals",
+      "cohort_size": 7,
+      "low_sample_warning": true,
+      "stage_counts": {
+        "enrolled": 7,
+        "activated": 7,
+        "early_engaged": 6,
+        "mid_retained": 4,
+        "late_retained": 3,
+        "completed": 3
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 1.0,
+        "early_engaged": 0.8571,
+        "mid_retained": 0.5714,
+        "late_retained": 0.4286,
+        "completed": 0.4286
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 1.0,
+        "early_engaged": 0.8571,
+        "mid_retained": 0.6667,
+        "late_retained": 0.75,
+        "completed": 1.0
+      },
+      "completion_rate": 0.4286,
+      "completion_ci_low": 0.1582,
+      "completion_ci_high": 0.7495,
+      "biggest_drop_transition": "3. Early Momentum (VLE + Early Assessment) -> 4. Mid-Course Milestone",
+      "biggest_drop_pct": 0.3333
+    },
+    {
+      "segment_dimension": "highest_education",
+      "segment_value": "Lower Than A Level",
+      "cohort_size": 334,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 334,
+        "activated": 306,
+        "early_engaged": 263,
+        "mid_retained": 212,
+        "late_retained": 191,
+        "completed": 155
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9162,
+        "early_engaged": 0.7874,
+        "mid_retained": 0.6347,
+        "late_retained": 0.5719,
+        "completed": 0.4641
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9162,
+        "early_engaged": 0.8595,
+        "mid_retained": 0.8061,
+        "late_retained": 0.9009,
+        "completed": 0.8115
+      },
+      "completion_rate": 0.4641,
+      "completion_ci_low": 0.4113,
+      "completion_ci_high": 0.5177,
+      "biggest_drop_transition": "3. Early Momentum (VLE + Early Assessment) -> 4. Mid-Course Milestone",
+      "biggest_drop_pct": 0.1939
+    },
+    {
+      "segment_dimension": "highest_education",
+      "segment_value": "A Level or Equivalent",
+      "cohort_size": 343,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 343,
+        "activated": 331,
+        "early_engaged": 287,
+        "mid_retained": 242,
+        "late_retained": 216,
+        "completed": 183
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.965,
+        "early_engaged": 0.8367,
+        "mid_retained": 0.7055,
+        "late_retained": 0.6297,
+        "completed": 0.5335
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.965,
+        "early_engaged": 0.8671,
+        "mid_retained": 0.8432,
+        "late_retained": 0.8926,
+        "completed": 0.8472
+      },
+      "completion_rate": 0.5335,
+      "completion_ci_low": 0.4807,
+      "completion_ci_high": 0.5857,
+      "biggest_drop_transition": "3. Early Momentum (VLE + Early Assessment) -> 4. Mid-Course Milestone",
+      "biggest_drop_pct": 0.1568
+    },
+    {
+      "segment_dimension": "highest_education",
+      "segment_value": "HE Qualification",
+      "cohort_size": 124,
+      "low_sample_warning": false,
+      "stage_counts": {
+        "enrolled": 124,
+        "activated": 123,
+        "early_engaged": 108,
+        "mid_retained": 93,
+        "late_retained": 84,
+        "completed": 72
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9919,
+        "early_engaged": 0.871,
+        "mid_retained": 0.75,
+        "late_retained": 0.6774,
+        "completed": 0.5806
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 0.9919,
+        "early_engaged": 0.878,
+        "mid_retained": 0.8611,
+        "late_retained": 0.9032,
+        "completed": 0.8571
+      },
+      "completion_rate": 0.5806,
+      "completion_ci_low": 0.4926,
+      "completion_ci_high": 0.6638,
+      "biggest_drop_transition": "5. Late-Course Persistence -> 6. Completed (Pass / Distinction)",
+      "biggest_drop_pct": 0.1429
+    },
+    {
+      "segment_dimension": "highest_education",
+      "segment_value": "Post Graduate Qualification",
+      "cohort_size": 7,
+      "low_sample_warning": true,
+      "stage_counts": {
+        "enrolled": 7,
+        "activated": 7,
+        "early_engaged": 6,
+        "mid_retained": 6,
+        "late_retained": 6,
+        "completed": 6
+      },
+      "stage_top_rates": {
+        "enrolled": 1.0,
+        "activated": 1.0,
+        "early_engaged": 0.8571,
+        "mid_retained": 0.8571,
+        "late_retained": 0.8571,
+        "completed": 0.8571
+      },
+      "stage_step_rates": {
+        "enrolled": 1.0,
+        "activated": 1.0,
+        "early_engaged": 0.8571,
+        "mid_retained": 1.0,
+        "late_retained": 1.0,
+        "completed": 1.0
+      },
+      "completion_rate": 0.8571,
+      "completion_ci_low": 0.4869,
+      "completion_ci_high": 0.9743,
+      "biggest_drop_transition": "2. Activated (Onboarding VLE) -> 3. Early Momentum (VLE + Early Assessment)",
+      "biggest_drop_pct": 0.1429
+    }
+  ],
+  "assistant": {
+    "disengagement_summary": [
+      "Overall cohort completion (6. Completed (Pass / Distinction)) is 51.4% (95% Wilson CI: 48.0%-54.8%, n=815).",
+      "Steepest relative drop-off occurs at 4. Mid-Course Milestone: 16.9% of learners from the prior stage leave (113 learners lost).",
+      "Course-level disparity: Module DDD completes at 44.8% (n=145) vs Module AAA at 69.6% (n=79).",
+      "Education gap: 'Lower Than A Level' learners complete at 46.4% vs 'HE Qualification' at 58.1% (11.7 pp gap).",
+      "Strongest engagement separator: 'oucontent' shows a 7.1x click ratio between completers (584.4 clicks) and early dropouts (82.3 clicks)."
+    ],
+    "ranked_recommendations": [
+      {
+        "rank": 1,
+        "activity_id": "ACT_OUCONTENT_SCAFFOLD",
+        "title": "Chunked Interactive Reading Guide (oucontent) + Worked Examples",
+        "activity_type": "oucontent",
+        "target_stage": "early_engaged",
+        "prerequisite_tags": [
+          "vle_activated"
+        ],
+        "score": 9.4,
+        "triggered_rules": [
+          {
+            "rule_id": "R02",
+            "rule_name": "Learner Activity Preference Match",
+            "weight_delta": 1.6,
+            "evidence": "Matches learner preference 'oucontent' (intervention type: oucontent)."
+          },
+          {
+            "rule_id": "R03",
+            "rule_name": "All Prerequisites Satisfied",
+            "weight_delta": 1.2,
+            "evidence": "Satisfied tags: vle_activated."
+          },
+          {
+            "rule_id": "R04",
+            "rule_name": "Low Previous Assessment Remediation",
+            "weight_delta": 2.0,
+            "evidence": "Prior score 36.0/100 (<50) prioritizes scaffolded remediation."
+          },
+          {
+            "rule_id": "R05",
+            "rule_name": "Repeat-Attempt Early Support",
+            "weight_delta": 0.8,
+            "evidence": "Learner has 1 prior attempt(s); boosting early/mid retention support."
+          },
+          {
+            "rule_id": "R06",
+            "rule_name": "Empirical Completer Engagement Lift",
+            "weight_delta": 1.5,
+            "evidence": "Activity 'oucontent' shows 7.10x higher clicks among completers."
+          }
+        ],
+        "rationale": "[R02] Matches learner preference 'oucontent' (intervention type: oucontent). | [R03] Satisfied tags: vle_activated. | [R04] Prior score 36.0/100 (<50) prioritizes scaffolded remediation. | [R05] Learner has 1 prior attempt(s); boosting early/mid retention support. | [R06] Activity 'oucontent' shows 7.10x higher clicks among completers."
+      },
+      {
+        "rank": 2,
+        "activity_id": "ACT_REMEDIAL_PREREQ_LAB",
+        "title": "Prerequisite Mastery Primer & Score-Recovery Feedback Clinic",
+        "activity_type": "resource",
+        "target_stage": "mid_retained",
+        "prerequisite_tags": [
+          "vle_activated",
+          "early_assessment_attempted",
+          "low_early_score"
+        ],
+        "score": 8.868,
+        "triggered_rules": [
+          {
+            "rule_id": "R01",
+            "rule_name": "High Stage Drop-Off Severity",
+            "weight_delta": 0.843,
+            "evidence": "Target stage 'mid_retained' drops 16.9% of prior-stage learners."
+          },
+          {
+            "rule_id": "R02",
+            "rule_name": "Learner Activity Preference Match",
+            "weight_delta": 0.9,
+            "evidence": "Matches learner preference 'oucontent' (intervention type: resource)."
+          },
+          {
+            "rule_id": "R03",
+            "rule_name": "All Prerequisites Satisfied",
+            "weight_delta": 1.2,
+            "evidence": "Satisfied tags: early_assessment_attempted, low_early_score, vle_activated."
+          },
+          {
+            "rule_id": "R04",
+            "rule_name": "Low Previous Assessment Remediation",
+            "weight_delta": 2.0,
+            "evidence": "Prior score 36.0/100 (<50) prioritizes scaffolded remediation."
+          },
+          {
+            "rule_id": "R05",
+            "rule_name": "Repeat-Attempt Early Support",
+            "weight_delta": 0.8,
+            "evidence": "Learner has 1 prior attempt(s); boosting early/mid retention support."
+          },
+          {
+            "rule_id": "R06",
+            "rule_name": "Empirical Completer Engagement Lift",
+            "weight_delta": 1.025,
+            "evidence": "Activity 'resource' shows 5.10x higher clicks among completers."
+          }
+        ],
+        "rationale": "[R01] Target stage 'mid_retained' drops 16.9% of prior-stage learners. | [R02] Matches learner preference 'oucontent' (intervention type: resource). | [R03] Satisfied tags: early_assessment_attempted, low_early_score, vle_activated. | [R04] Prior score 36.0/100 (<50) prioritizes scaffolded remediation. | [R05] Learner has 1 prior attempt(s); boosting early/mid retention support. | [R06] Activity 'resource' shows 5.10x higher clicks among completers."
+      },
+      {
+        "rank": 3,
+        "activity_id": "ACT_EARLY_QUIZ_WARMUP",
+        "title": "Low-Stakes Diagnostic Quiz Before First Graded TMA",
+        "activity_type": "quiz",
+        "target_stage": "early_engaged",
+        "prerequisite_tags": [
+          "vle_activated"
+        ],
+        "score": 8.525,
+        "triggered_rules": [
+          {
+            "rule_id": "R02",
+            "rule_name": "Learner Activity Preference Match",
+            "weight_delta": 0.9,
+            "evidence": "Matches learner preference 'oucontent' (intervention type: quiz)."
+          },
+          {
+            "rule_id": "R03",
+            "rule_name": "All Prerequisites Satisfied",
+            "weight_delta": 1.2,
+            "evidence": "Satisfied tags: vle_activated."
+          },
+          {
+            "rule_id": "R04",
+            "rule_name": "Low Previous Assessment Remediation",
+            "weight_delta": 2.0,
+            "evidence": "Prior score 36.0/100 (<50) prioritizes scaffolded remediation."
+          },
+          {
+            "rule_id": "R05",
+            "rule_name": "Repeat-Attempt Early Support",
+            "weight_delta": 0.8,
+            "evidence": "Learner has 1 prior attempt(s); boosting early/mid retention support."
+          },
+          {
+            "rule_id": "R06",
+            "rule_name": "Empirical Completer Engagement Lift",
+            "weight_delta": 1.425,
+            "evidence": "Activity 'quiz' shows 6.70x higher clicks among completers."
+          }
+        ],
+        "rationale": "[R02] Matches learner preference 'oucontent' (intervention type: quiz). | [R03] Satisfied tags: vle_activated. | [R04] Prior score 36.0/100 (<50) prioritizes scaffolded remediation. | [R05] Learner has 1 prior attempt(s); boosting early/mid retention support. | [R06] Activity 'quiz' shows 6.70x higher clicks among completers."
+      },
+      {
+        "rank": 4,
+        "activity_id": "ACT_FORUM_PEER_POD",
+        "title": "Facilitated Study-Group Check-In & TMA Q&A Thread (forumng)",
+        "activity_type": "forumng",
+        "target_stage": "mid_retained",
+        "prerequisite_tags": [
+          "vle_activated",
+          "early_assessment_attempted"
+        ],
+        "score": 7.118,
+        "triggered_rules": [
+          {
+            "rule_id": "R01",
+            "rule_name": "High Stage Drop-Off Severity",
+            "weight_delta": 0.843,
+            "evidence": "Target stage 'mid_retained' drops 16.9% of prior-stage learners."
+          },
+          {
+            "rule_id": "R02",
+            "rule_name": "Learner Activity Preference Match",
+            "weight_delta": 0.9,
+            "evidence": "Matches learner preference 'oucontent' (intervention type: forumng)."
+          },
+          {
+            "rule_id": "R03",
+            "rule_name": "All Prerequisites Satisfied",
+            "weight_delta": 1.2,
+            "evidence": "Satisfied tags: early_assessment_attempted, vle_activated."
+          },
+          {
+            "rule_id": "R05",
+            "rule_name": "Repeat-Attempt Early Support",
+            "weight_delta": 0.8,
+            "evidence": "Learner has 1 prior attempt(s); boosting early/mid retention support."
+          },
+          {
+            "rule_id": "R06",
+            "rule_name": "Empirical Completer Engagement Lift",
+            "weight_delta": 1.475,
+            "evidence": "Activity 'forumng' shows 6.90x higher clicks among completers."
+          }
+        ],
+        "rationale": "[R01] Target stage 'mid_retained' drops 16.9% of prior-stage learners. | [R02] Matches learner preference 'oucontent' (intervention type: forumng). | [R03] Satisfied tags: early_assessment_attempted, vle_activated. | [R05] Learner has 1 prior attempt(s); boosting early/mid retention support. | [R06] Activity 'forumng' shows 6.90x higher clicks among completers."
+      },
+      {
+        "rank": 5,
+        "activity_id": "ACT_ONBOARD_TOUR",
+        "title": "Guided Week-0 Course Orientation & First-Click Checklist",
+        "activity_type": "subpage",
+        "target_stage": "activated",
+        "prerequisite_tags": [
+          "enrolled"
+        ],
+        "score": 4.968,
+        "triggered_rules": [
+          {
+            "rule_id": "R03",
+            "rule_name": "All Prerequisites Satisfied",
+            "weight_delta": 1.2,
+            "evidence": "Satisfied tags: enrolled."
+          },
+          {
+            "rule_id": "R05",
+            "rule_name": "Repeat-Attempt Early Support",
+            "weight_delta": 0.8,
+            "evidence": "Learner has 1 prior attempt(s); boosting early/mid retention support."
+          },
+          {
+            "rule_id": "R06",
+            "rule_name": "Empirical Completer Engagement Lift",
+            "weight_delta": 0.968,
+            "evidence": "Activity 'subpage' shows 4.87x higher clicks among completers."
+          }
+        ],
+        "rationale": "[R03] Satisfied tags: enrolled. | [R05] Learner has 1 prior attempt(s); boosting early/mid retention support. | [R06] Activity 'subpage' shows 4.87x higher clicks among completers."
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "H1",
+        "target_stage": "4. Mid-Course Milestone",
+        "target_segment": "All active-at-start learners",
+        "intervention": "Chunked Interactive Reading Guide (oucontent) + Worked Examples",
+        "primary_metric": "Step conversion into 4. Mid-Course Milestone",
+        "baseline_rate": 0.8313,
+        "expected_lift_pp": 5.0,
+        "required_sample_per_arm": 772,
+        "confidence_note": "95% Wilson CI on baseline step conversion: 80.1%-85.8%."
+      },
+      {
+        "hypothesis_id": "H2",
+        "target_stage": "3. Early Momentum (VLE + Early Assessment) -> 4. Mid-Course Milestone",
+        "target_segment": "code_module=DDD",
+        "intervention": "Early diagnostic quiz + worked-example oucontent pacing before first TMA",
+        "primary_metric": "Course completion rate in Module DDD",
+        "baseline_rate": 0.4483,
+        "expected_lift_pp": 4.5,
+        "required_sample_per_arm": 1931,
+        "confidence_note": "Module DDD baseline 44.8% (n=145, CI 37.0%-53.0%)."
+      },
+      {
+        "hypothesis_id": "H3",
+        "target_stage": "3. Early Momentum (VLE + Early Assessment)",
+        "target_segment": "highest_education=Lower Than A Level",
+        "intervention": "Prerequisite primer module + peer forum check-in in Weeks 1-3",
+        "primary_metric": "Early Momentum reach rate & final course completion",
+        "baseline_rate": 0.4641,
+        "expected_lift_pp": 5.0,
+        "required_sample_per_arm": 1568,
+        "confidence_note": "Segment n=334, 95% CI 41.1%-51.8%."
+      }
+    ],
+    "uncertainty_notes": [
+      "Low-sample caution (n below threshold, wide Wilson CI): highest_education=No Formal quals (n=7), highest_education=Post Graduate Qualification (n=7)",
+      "Wide confidence intervals (>10 pp): code_module=DDD (CI width 16.0 pp), code_module=FFF (CI width 15.8 pp), code_module=CCC (CI width 22.9 pp), code_module=BBB (CI width 16.5 pp), code_module=EEE (CI width 17.8 pp)"
+    ],
+    "api_comparison": {
+      "provider": "mock",
+      "model": "offline-baseline-mock-v1",
+      "api_summary": "Across 815 cohort learners, overall completion is 51.4% (95% CI 48.0%-54.8%). The primary disengagement bottleneck is 4. Mid-Course Milestone with a 16.9% step drop-off. Module DDD has the lowest completion at 44.8%.",
+      "api_hypotheses": [
+        "Test an early-engagement diagnostic quiz prior to 4. Mid-Course Milestone to reduce its 16.9% step drop-off.",
+        "Test structured oucontent walkthroughs + peer forum check-ins for Lower Than A Level learners."
+      ],
+      "baseline_primary_bottleneck": "4. Mid-Course Milestone",
+      "baseline_completion_rate": 0.5141,
+      "numerical_agreement_score": 1.0,
+      "discrepancies": [],
+      "uncertainty_flags": [
+        "Low-sample caution (n below threshold, wide Wilson CI): highest_education=No Formal quals (n=7), highest_education=Post Graduate Qualification (n=7)",
+        "Wide confidence intervals (>10 pp): code_module=DDD (CI width 16.0 pp), code_module=FFF (CI width 15.8 pp), code_module=CCC (CI width 22.9 pp), code_module=BBB (CI width 16.5 pp), code_module=EEE (CI width 17.8 pp)"
+      ],
+      "used_fallback": false
+    },
+    "metadata": {
+      "api_provider": "mock",
+      "learner_preference": "oucontent",
+      "previous_score": 36.0,
+      "prior_attempts": 1
+    }
+  }
+}

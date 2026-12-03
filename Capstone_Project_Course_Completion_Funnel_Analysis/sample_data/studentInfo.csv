@@ -1,0 +1,881 @@
+code_module,code_presentation,id_student,gender,region,highest_education,imd_band,age_band,num_of_prev_attempts,studied_credits,disability,final_result
+AAA,2013J,45462,M,Scotland,HE Qualification,30-40%,0-35,0,60,N,Pass
+AAA,2013J,113295,M,Yorkshire Region,Lower Than A Level,60-70%,35-55,0,60,N,Pass
+AAA,2013J,114017,F,North Region,Post Graduate Qualification,?,35-55,0,60,N,Pass
+AAA,2013J,137873,M,South West Region,A Level or Equivalent,40-50%,35-55,0,60,N,Pass
+AAA,2013J,146188,F,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,Y,Fail
+AAA,2013J,200860,M,London Region,Lower Than A Level,50-60%,35-55,0,60,N,Pass
+AAA,2013J,229361,M,East Midlands Region,A Level or Equivalent,50-60%,0-35,0,60,N,Pass
+AAA,2013J,238007,M,South Region,HE Qualification,90-100%,55<=,0,60,N,Pass
+AAA,2013J,241649,M,East Anglian Region,HE Qualification,90-100%,35-55,0,60,N,Pass
+AAA,2013J,241729,F,East Midlands Region,HE Qualification,60-70%,35-55,0,60,N,Fail
+AAA,2013J,287548,M,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,120,N,Pass
+AAA,2013J,364177,M,East Anglian Region,Lower Than A Level,70-80%,35-55,0,60,N,Fail
+AAA,2013J,404804,M,Wales,Lower Than A Level,20-30%,35-55,0,120,N,Pass
+AAA,2013J,415969,M,West Midlands Region,HE Qualification,0-10%,35-55,0,90,N,Withdrawn
+AAA,2013J,495284,M,South East Region,HE Qualification,80-90%,0-35,0,120,N,Pass
+AAA,2013J,544103,M,North Western Region,HE Qualification,40-50%,0-35,0,120,N,Pass
+AAA,2013J,564450,M,West Midlands Region,HE Qualification,80-90%,0-35,0,120,N,Fail
+AAA,2013J,568601,F,Scotland,HE Qualification,30-40%,0-35,0,60,N,Withdrawn
+AAA,2013J,591774,M,South Region,Post Graduate Qualification,90-100%,35-55,0,60,N,Pass
+AAA,2013J,1456619,M,South West Region,A Level or Equivalent,90-100%,35-55,0,60,N,Withdrawn
+AAA,2013J,1626710,M,North Western Region,A Level or Equivalent,60-70%,35-55,0,60,N,Distinction
+AAA,2013J,1640609,M,West Midlands Region,A Level or Equivalent,30-40%,35-55,0,60,N,Pass
+AAA,2013J,1942396,F,East Anglian Region,Lower Than A Level,40-50%,35-55,0,120,Y,Pass
+AAA,2013J,2065691,M,London Region,A Level or Equivalent,30-40%,35-55,0,330,Y,Withdrawn
+AAA,2013J,2073016,F,London Region,Lower Than A Level,30-40%,35-55,0,60,N,Withdrawn
+AAA,2013J,2104505,M,West Midlands Region,Lower Than A Level,0-10%,35-55,0,60,N,Pass
+AAA,2013J,2122180,F,North Western Region,Lower Than A Level,80-90%,35-55,0,60,N,Distinction
+AAA,2013J,2139353,M,London Region,A Level or Equivalent,50-60%,35-55,0,120,N,Withdrawn
+AAA,2013J,2182846,F,London Region,A Level or Equivalent,70-80%,35-55,0,60,N,Pass
+AAA,2013J,2411661,F,South Region,A Level or Equivalent,80-90%,0-35,0,120,N,Fail
+AAA,2013J,2461190,M,South Region,HE Qualification,70-80%,55<=,0,60,N,Fail
+AAA,2013J,2498700,F,North Western Region,Lower Than A Level,40-50%,0-35,0,240,N,Pass
+AAA,2013J,2523736,M,North Western Region,A Level or Equivalent,20-30%,55<=,0,120,N,Pass
+AAA,2013J,2552472,F,South Region,HE Qualification,80-90%,35-55,0,120,N,Withdrawn
+AAA,2013J,2557283,M,Yorkshire Region,HE Qualification,80-90%,55<=,0,60,N,Pass
+AAA,2013J,2559575,M,South West Region,Lower Than A Level,30-40%,0-35,0,60,N,Pass
+AAA,2013J,2562034,M,East Anglian Region,A Level or Equivalent,70-80%,0-35,0,60,N,Pass
+AAA,2013J,2576122,M,North Western Region,A Level or Equivalent,70-80%,0-35,0,60,N,Withdrawn
+AAA,2013J,2613116,F,London Region,Lower Than A Level,10-20,35-55,0,60,N,Pass
+AAA,2013J,2650282,M,London Region,A Level or Equivalent,0-10%,35-55,0,60,N,Pass
+AAA,2014J,46844,M,North Region,HE Qualification,30-40%,35-55,0,60,N,Pass
+AAA,2014J,75255,M,North Western Region,A Level or Equivalent,40-50%,0-35,0,120,N,Pass
+AAA,2014J,85302,M,London Region,Lower Than A Level,80-90%,35-55,0,60,N,Pass
+AAA,2014J,109155,F,South Region,HE Qualification,90-100%,0-35,0,60,N,Pass
+AAA,2014J,135400,F,South East Region,Lower Than A Level,90-100%,35-55,1,60,Y,Pass
+AAA,2014J,146503,M,East Anglian Region,Lower Than A Level,30-40%,35-55,0,120,Y,Pass
+AAA,2014J,148993,F,North Western Region,A Level or Equivalent,30-40%,35-55,1,60,Y,Pass
+AAA,2014J,185350,M,Yorkshire Region,Lower Than A Level,10-20,35-55,0,60,N,Fail
+AAA,2014J,235507,M,Yorkshire Region,A Level or Equivalent,90-100%,0-35,1,180,N,Pass
+AAA,2014J,248581,F,West Midlands Region,A Level or Equivalent,40-50%,0-35,0,60,N,Distinction
+AAA,2014J,258587,M,South West Region,A Level or Equivalent,10-20,35-55,0,60,N,Distinction
+AAA,2014J,288994,M,Scotland,A Level or Equivalent,30-40%,0-35,0,120,N,Fail
+AAA,2014J,294496,M,North Western Region,A Level or Equivalent,10-20,35-55,0,60,Y,Pass
+AAA,2014J,302476,M,South East Region,A Level or Equivalent,70-80%,0-35,0,60,N,Distinction
+AAA,2014J,310412,F,London Region,A Level or Equivalent,40-50%,35-55,0,60,N,Pass
+AAA,2014J,311235,M,South West Region,A Level or Equivalent,50-60%,35-55,0,60,N,Pass
+AAA,2014J,330594,M,South West Region,Lower Than A Level,50-60%,0-35,0,60,N,Pass
+AAA,2014J,350939,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,60,N,Pass
+AAA,2014J,364957,F,East Anglian Region,HE Qualification,70-80%,35-55,0,60,N,Pass
+AAA,2014J,384203,M,Scotland,HE Qualification,20-30%,0-35,0,120,N,Pass
+AAA,2014J,401404,M,West Midlands Region,A Level or Equivalent,90-100%,0-35,0,180,N,Pass
+AAA,2014J,411971,M,Ireland,A Level or Equivalent,40-50%,0-35,0,60,N,Pass
+AAA,2014J,429858,M,Ireland,Lower Than A Level,?,0-35,0,300,N,Distinction
+AAA,2014J,431025,M,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,150,N,Fail
+AAA,2014J,447481,M,Ireland,A Level or Equivalent,70-80%,0-35,0,60,N,Pass
+AAA,2014J,603834,F,Scotland,HE Qualification,50-60%,0-35,0,90,N,Pass
+AAA,2014J,623710,F,South East Region,A Level or Equivalent,20-30%,35-55,0,120,N,Withdrawn
+AAA,2014J,628088,M,South East Region,A Level or Equivalent,70-80%,0-35,0,60,Y,Withdrawn
+AAA,2014J,628312,F,South East Region,HE Qualification,80-90%,0-35,0,120,N,Withdrawn
+AAA,2014J,630142,M,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,120,N,Withdrawn
+AAA,2014J,1268696,M,South West Region,HE Qualification,80-90%,35-55,0,60,N,Pass
+AAA,2014J,1609002,F,East Midlands Region,A Level or Equivalent,70-80%,35-55,0,60,N,Pass
+AAA,2014J,2434159,M,North Western Region,A Level or Equivalent,10-20,0-35,0,60,N,Pass
+AAA,2014J,2576122,M,North Western Region,A Level or Equivalent,70-80%,35-55,1,60,N,Fail
+AAA,2014J,2595841,F,East Midlands Region,Lower Than A Level,60-70%,35-55,0,60,N,Fail
+AAA,2014J,2606802,M,North Region,A Level or Equivalent,60-70%,0-35,0,60,N,Fail
+AAA,2014J,2633226,M,South West Region,A Level or Equivalent,50-60%,35-55,0,60,N,Pass
+AAA,2014J,2642935,F,East Midlands Region,Lower Than A Level,80-90%,35-55,0,60,N,Distinction
+AAA,2014J,2677624,M,North Western Region,A Level or Equivalent,10-20,35-55,0,90,N,Pass
+AAA,2014J,2694788,F,South Region,A Level or Equivalent,70-80%,35-55,0,180,Y,Fail
+BBB,2013B,153212,F,South West Region,Lower Than A Level,40-50%,35-55,1,120,N,Distinction
+BBB,2013B,186780,F,North Western Region,A Level or Equivalent,10-20,35-55,2,120,Y,Withdrawn
+BBB,2013B,376617,M,West Midlands Region,Lower Than A Level,30-40%,35-55,0,60,N,Pass
+BBB,2013B,412407,M,South East Region,A Level or Equivalent,30-40%,0-35,1,60,N,Pass
+BBB,2013B,423871,F,Yorkshire Region,A Level or Equivalent,0-10%,0-35,0,90,N,Pass
+BBB,2013B,483064,F,North Region,A Level or Equivalent,40-50%,0-35,0,60,N,Pass
+BBB,2013B,488425,M,South East Region,Lower Than A Level,10-20,35-55,0,60,N,Fail
+BBB,2013B,488929,F,South East Region,Lower Than A Level,20-30%,0-35,0,60,Y,Withdrawn
+BBB,2013B,492240,F,South Region,A Level or Equivalent,90-100%,0-35,1,120,N,Pass
+BBB,2013B,499027,F,West Midlands Region,Lower Than A Level,70-80%,0-35,0,60,N,Pass
+BBB,2013B,499511,F,South West Region,A Level or Equivalent,30-40%,35-55,1,120,N,Distinction
+BBB,2013B,505499,M,South East Region,A Level or Equivalent,60-70%,0-35,0,60,N,Withdrawn
+BBB,2013B,509737,F,Scotland,Lower Than A Level,10-20,35-55,1,120,N,Fail
+BBB,2013B,515311,F,West Midlands Region,A Level or Equivalent,20-30%,0-35,1,120,Y,Pass
+BBB,2013B,519800,F,Wales,Lower Than A Level,70-80%,35-55,1,120,N,Pass
+BBB,2013B,524496,F,West Midlands Region,A Level or Equivalent,0-10%,35-55,0,60,N,Withdrawn
+BBB,2013B,526506,F,Yorkshire Region,A Level or Equivalent,60-70%,0-35,1,240,N,Withdrawn
+BBB,2013B,529212,F,West Midlands Region,Lower Than A Level,40-50%,0-35,1,180,N,Pass
+BBB,2013B,532317,F,Yorkshire Region,Lower Than A Level,0-10%,0-35,0,60,N,Fail
+BBB,2013B,534151,F,North Region,Lower Than A Level,40-50%,0-35,0,120,N,Withdrawn
+BBB,2013B,535755,F,North Western Region,HE Qualification,10-20,0-35,0,60,N,Pass
+BBB,2013B,537193,F,Yorkshire Region,A Level or Equivalent,70-80%,0-35,0,120,N,Pass
+BBB,2013B,542396,F,South Region,Lower Than A Level,20-30%,35-55,0,60,N,Withdrawn
+BBB,2013B,542622,F,North Western Region,Lower Than A Level,30-40%,35-55,0,60,N,Fail
+BBB,2013B,543896,F,South East Region,A Level or Equivalent,0-10%,0-35,0,60,N,Withdrawn
+BBB,2013B,544859,F,North Western Region,A Level or Equivalent,20-30%,35-55,0,60,N,Fail
+BBB,2013B,546015,F,West Midlands Region,Lower Than A Level,50-60%,35-55,0,60,N,Withdrawn
+BBB,2013B,547755,F,Wales,Lower Than A Level,90-100%,35-55,0,120,N,Withdrawn
+BBB,2013B,548124,F,South Region,A Level or Equivalent,40-50%,35-55,0,60,N,Pass
+BBB,2013B,548981,F,Yorkshire Region,A Level or Equivalent,0-10%,0-35,0,60,N,Fail
+BBB,2013B,551504,M,Yorkshire Region,A Level or Equivalent,0-10%,0-35,0,60,N,Fail
+BBB,2013B,555414,F,North Western Region,Lower Than A Level,30-40%,0-35,0,60,N,Pass
+BBB,2013B,555838,F,Wales,HE Qualification,60-70%,0-35,0,120,N,Pass
+BBB,2013B,557285,F,South Region,Lower Than A Level,70-80%,35-55,0,60,N,Pass
+BBB,2013B,558042,F,Yorkshire Region,HE Qualification,40-50%,35-55,0,120,N,Distinction
+BBB,2013B,561452,F,South West Region,A Level or Equivalent,70-80%,0-35,0,120,N,Distinction
+BBB,2013B,562465,F,West Midlands Region,Lower Than A Level,0-10%,0-35,0,120,N,Pass
+BBB,2013B,2205383,F,North Western Region,A Level or Equivalent,40-50%,35-55,0,90,N,Fail
+BBB,2013B,2293443,F,South East Region,Lower Than A Level,30-40%,35-55,1,120,Y,Distinction
+BBB,2013B,2620178,M,South Region,Lower Than A Level,20-30%,0-35,0,60,N,Distinction
+BBB,2013J,48040,F,East Midlands Region,A Level or Equivalent,20-30%,35-55,0,120,N,Pass
+BBB,2013J,63044,F,London Region,Lower Than A Level,20-30%,0-35,1,120,N,Fail
+BBB,2013J,90243,F,Wales,HE Qualification,70-80%,35-55,0,60,N,Pass
+BBB,2013J,241338,F,South West Region,Lower Than A Level,60-70%,35-55,0,120,N,Fail
+BBB,2013J,375960,F,North Region,A Level or Equivalent,10-20,0-35,0,90,N,Pass
+BBB,2013J,409930,F,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,120,N,Pass
+BBB,2013J,482556,F,East Anglian Region,A Level or Equivalent,90-100%,35-55,0,60,N,Withdrawn
+BBB,2013J,491966,F,East Anglian Region,A Level or Equivalent,60-70%,0-35,1,60,N,Pass
+BBB,2013J,492153,F,East Anglian Region,A Level or Equivalent,90-100%,35-55,0,120,Y,Pass
+BBB,2013J,498841,F,East Midlands Region,A Level or Equivalent,70-80%,0-35,0,120,N,Withdrawn
+BBB,2013J,510868,F,London Region,A Level or Equivalent,30-40%,35-55,0,90,N,Withdrawn
+BBB,2013J,512581,F,Scotland,Lower Than A Level,60-70%,0-35,1,60,N,Fail
+BBB,2013J,520006,F,East Midlands Region,A Level or Equivalent,80-90%,35-55,0,60,N,Distinction
+BBB,2013J,534998,F,North Region,Lower Than A Level,?,0-35,1,60,N,Pass
+BBB,2013J,535833,F,South West Region,Lower Than A Level,20-30%,0-35,0,60,N,Pass
+BBB,2013J,543279,F,Yorkshire Region,A Level or Equivalent,0-10%,0-35,0,60,N,Fail
+BBB,2013J,544627,F,East Anglian Region,Lower Than A Level,90-100%,0-35,1,60,N,Fail
+BBB,2013J,571871,F,South East Region,A Level or Equivalent,30-40%,0-35,0,120,N,Pass
+BBB,2013J,574727,F,North Western Region,Lower Than A Level,10-20,0-35,0,60,N,Withdrawn
+BBB,2013J,575794,F,Wales,HE Qualification,70-80%,0-35,0,60,N,Withdrawn
+BBB,2013J,578062,F,West Midlands Region,Lower Than A Level,10-20,0-35,0,60,N,Fail
+BBB,2013J,578739,F,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,Withdrawn
+BBB,2013J,585963,F,East Midlands Region,A Level or Equivalent,10-20,0-35,0,60,Y,Fail
+BBB,2013J,586393,F,South Region,Lower Than A Level,80-90%,0-35,0,60,N,Fail
+BBB,2013J,587810,F,Wales,Lower Than A Level,30-40%,0-35,0,120,N,Pass
+BBB,2013J,589471,F,South Region,Lower Than A Level,90-100%,35-55,0,90,N,Withdrawn
+BBB,2013J,590310,F,East Midlands Region,Lower Than A Level,0-10%,35-55,0,180,N,Withdrawn
+BBB,2013J,595241,M,South West Region,Lower Than A Level,30-40%,0-35,0,60,N,Fail
+BBB,2013J,599434,M,East Midlands Region,A Level or Equivalent,80-90%,0-35,0,60,N,Fail
+BBB,2013J,600967,F,London Region,A Level or Equivalent,20-30%,35-55,0,120,N,Fail
+BBB,2013J,601251,F,West Midlands Region,A Level or Equivalent,70-80%,0-35,0,60,N,Pass
+BBB,2013J,601505,F,Scotland,HE Qualification,70-80%,0-35,0,120,N,Fail
+BBB,2013J,605914,F,North Region,Lower Than A Level,50-60%,0-35,0,120,N,Withdrawn
+BBB,2013J,605916,F,South Region,A Level or Equivalent,10-20,35-55,0,60,N,Pass
+BBB,2013J,610449,F,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,120,Y,Withdrawn
+BBB,2013J,610770,F,Wales,No Formal quals,0-10%,35-55,0,60,N,Withdrawn
+BBB,2013J,2239140,F,South Region,A Level or Equivalent,30-40%,35-55,2,60,N,Fail
+BBB,2013J,2242290,F,North Western Region,HE Qualification,50-60%,35-55,1,60,N,Fail
+BBB,2013J,2468706,F,Scotland,HE Qualification,70-80%,35-55,0,75,N,Distinction
+BBB,2013J,2693772,F,London Region,Lower Than A Level,30-40%,0-35,0,60,N,Withdrawn
+BBB,2014B,63721,F,South East Region,Lower Than A Level,80-90%,0-35,0,60,Y,Distinction
+BBB,2014B,200506,F,North Western Region,Lower Than A Level,30-40%,35-55,0,60,N,Withdrawn
+BBB,2014B,226747,F,East Anglian Region,A Level or Equivalent,70-80%,0-35,0,60,N,Distinction
+BBB,2014B,283131,M,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,60,N,Fail
+BBB,2014B,351767,F,South East Region,HE Qualification,20-30%,35-55,1,60,N,Withdrawn
+BBB,2014B,365111,F,Scotland,HE Qualification,30-40%,0-35,1,75,Y,Withdrawn
+BBB,2014B,388041,F,North Western Region,A Level or Equivalent,60-70%,0-35,2,120,N,Withdrawn
+BBB,2014B,393131,F,Scotland,Lower Than A Level,40-50%,0-35,0,60,N,Fail
+BBB,2014B,400729,F,East Anglian Region,HE Qualification,90-100%,35-55,0,60,N,Withdrawn
+BBB,2014B,406974,M,West Midlands Region,A Level or Equivalent,10-20,0-35,2,240,N,Fail
+BBB,2014B,411895,F,East Anglian Region,Lower Than A Level,0-10%,0-35,3,120,N,Fail
+BBB,2014B,500395,F,East Midlands Region,Lower Than A Level,10-20,35-55,0,60,N,Withdrawn
+BBB,2014B,510141,F,East Anglian Region,Lower Than A Level,60-70%,0-35,2,120,Y,Fail
+BBB,2014B,526948,F,London Region,Lower Than A Level,20-30%,35-55,0,240,N,Withdrawn
+BBB,2014B,535506,M,Wales,A Level or Equivalent,40-50%,0-35,1,120,N,Pass
+BBB,2014B,545254,M,Ireland,Lower Than A Level,90-100%,0-35,0,60,N,Pass
+BBB,2014B,549087,F,Yorkshire Region,Lower Than A Level,20-30%,0-35,0,90,N,Fail
+BBB,2014B,555994,M,London Region,Lower Than A Level,40-50%,0-35,0,60,N,Fail
+BBB,2014B,556012,M,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,Y,Fail
+BBB,2014B,556853,F,South Region,A Level or Equivalent,50-60%,0-35,0,60,N,Pass
+BBB,2014B,571880,F,Scotland,Lower Than A Level,30-40%,0-35,0,120,N,Pass
+BBB,2014B,587538,F,South East Region,Lower Than A Level,80-90%,35-55,0,120,N,Distinction
+BBB,2014B,606335,F,North Western Region,A Level or Equivalent,40-50%,0-35,0,120,Y,Withdrawn
+BBB,2014B,610802,F,Wales,A Level or Equivalent,40-50%,35-55,1,120,N,Fail
+BBB,2014B,612561,F,West Midlands Region,Lower Than A Level,60-70%,0-35,0,60,N,Withdrawn
+BBB,2014B,613199,F,Ireland,A Level or Equivalent,0-10%,0-35,1,120,Y,Pass
+BBB,2014B,619054,F,Scotland,HE Qualification,60-70%,0-35,0,120,N,Withdrawn
+BBB,2014B,622223,F,Scotland,HE Qualification,30-40%,0-35,0,60,N,Fail
+BBB,2014B,623651,F,North Western Region,A Level or Equivalent,70-80%,0-35,0,120,N,Withdrawn
+BBB,2014B,625185,F,East Midlands Region,A Level or Equivalent,10-20,0-35,0,60,N,Pass
+BBB,2014B,625307,F,East Anglian Region,Lower Than A Level,30-40%,35-55,0,60,N,Withdrawn
+BBB,2014B,626428,F,Wales,Lower Than A Level,40-50%,0-35,0,60,N,Fail
+BBB,2014B,626597,F,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,Withdrawn
+BBB,2014B,629103,F,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,60,N,Fail
+BBB,2014B,630586,F,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,Y,Fail
+BBB,2014B,631679,F,Wales,HE Qualification,30-40%,35-55,0,120,N,Distinction
+BBB,2014B,1332999,F,Wales,Lower Than A Level,30-40%,35-55,0,60,N,Distinction
+BBB,2014B,1786380,F,South East Region,A Level or Equivalent,90-100%,35-55,0,60,N,Pass
+BBB,2014B,2353787,M,East Midlands Region,Lower Than A Level,40-50%,35-55,1,60,N,Withdrawn
+BBB,2014B,2687644,M,South West Region,Lower Than A Level,10-20,35-55,1,60,Y,Withdrawn
+BBB,2014J,106095,F,North Western Region,A Level or Equivalent,70-80%,0-35,0,60,N,Pass
+BBB,2014J,151917,F,West Midlands Region,A Level or Equivalent,10-20,0-35,4,60,N,Pass
+BBB,2014J,242893,F,Yorkshire Region,No Formal quals,30-40%,0-35,2,60,N,Withdrawn
+BBB,2014J,297179,F,North Region,Lower Than A Level,50-60%,35-55,1,60,N,Pass
+BBB,2014J,366479,F,East Anglian Region,A Level or Equivalent,40-50%,35-55,0,60,N,Pass
+BBB,2014J,561773,F,North Western Region,Lower Than A Level,50-60%,35-55,0,120,N,Withdrawn
+BBB,2014J,578710,F,South West Region,Lower Than A Level,30-40%,0-35,0,60,N,Pass
+BBB,2014J,581178,F,North Western Region,Lower Than A Level,0-10%,0-35,0,60,N,Pass
+BBB,2014J,582709,F,East Anglian Region,Lower Than A Level,60-70%,35-55,0,60,N,Pass
+BBB,2014J,593346,F,North Western Region,Lower Than A Level,0-10%,35-55,0,60,N,Pass
+BBB,2014J,602696,F,East Midlands Region,A Level or Equivalent,80-90%,35-55,0,60,N,Distinction
+BBB,2014J,606914,F,South East Region,A Level or Equivalent,20-30%,0-35,0,120,N,Withdrawn
+BBB,2014J,612230,F,South East Region,Lower Than A Level,30-40%,0-35,0,120,N,Pass
+BBB,2014J,635890,F,Scotland,A Level or Equivalent,0-10%,0-35,0,120,N,Fail
+BBB,2014J,642083,F,South East Region,A Level or Equivalent,60-70%,0-35,0,60,N,Pass
+BBB,2014J,642122,F,Scotland,HE Qualification,20-30%,35-55,0,60,N,Pass
+BBB,2014J,644975,F,East Anglian Region,Lower Than A Level,40-50%,0-35,0,60,N,Withdrawn
+BBB,2014J,648416,F,North Region,A Level or Equivalent,80-90%,35-55,0,60,N,Pass
+BBB,2014J,649027,F,Yorkshire Region,A Level or Equivalent,10-20,0-35,0,120,N,Fail
+BBB,2014J,650269,F,Yorkshire Region,Lower Than A Level,50-60%,0-35,0,120,N,Pass
+BBB,2014J,650451,F,Wales,Lower Than A Level,20-30%,0-35,0,60,N,Withdrawn
+BBB,2014J,651659,F,London Region,Lower Than A Level,20-30%,35-55,0,120,N,Pass
+BBB,2014J,652105,F,Wales,Lower Than A Level,0-10%,0-35,0,60,N,Fail
+BBB,2014J,652886,M,South Region,A Level or Equivalent,40-50%,0-35,0,90,Y,Pass
+BBB,2014J,656711,F,Ireland,Lower Than A Level,60-70%,35-55,0,60,N,Pass
+BBB,2014J,674746,F,East Anglian Region,HE Qualification,50-60%,0-35,0,120,N,Withdrawn
+BBB,2014J,674784,F,South West Region,HE Qualification,40-50%,0-35,0,120,N,Pass
+BBB,2014J,682480,F,South East Region,Lower Than A Level,80-90%,0-35,0,60,N,Pass
+BBB,2014J,683465,F,Yorkshire Region,A Level or Equivalent,60-70%,0-35,0,120,N,Withdrawn
+BBB,2014J,683779,F,Wales,Lower Than A Level,20-30%,0-35,0,60,N,Pass
+BBB,2014J,685776,F,Wales,Lower Than A Level,30-40%,0-35,0,60,N,Fail
+BBB,2014J,687402,F,Wales,A Level or Equivalent,30-40%,35-55,0,60,N,Pass
+BBB,2014J,690211,F,South Region,A Level or Equivalent,80-90%,0-35,0,120,N,Pass
+BBB,2014J,690319,F,Wales,HE Qualification,90-100%,35-55,0,60,N,Pass
+BBB,2014J,692805,F,Scotland,Lower Than A Level,10-20,35-55,0,60,N,Pass
+BBB,2014J,693098,M,South East Region,A Level or Equivalent,90-100%,0-35,0,60,N,Pass
+BBB,2014J,694380,F,Ireland,HE Qualification,60-70%,0-35,0,60,N,Withdrawn
+BBB,2014J,694974,F,West Midlands Region,Lower Than A Level,20-30%,0-35,0,120,N,Withdrawn
+BBB,2014J,1891028,F,South Region,A Level or Equivalent,10-20,35-55,1,60,N,Fail
+BBB,2014J,2426864,F,East Midlands Region,A Level or Equivalent,0-10%,35-55,0,60,N,Pass
+CCC,2014B,83219,F,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,60,N,Pass
+CCC,2014B,84299,M,London Region,A Level or Equivalent,20-30%,0-35,0,120,N,Withdrawn
+CCC,2014B,105523,M,Scotland,HE Qualification,60-70%,35-55,0,90,N,Pass
+CCC,2014B,305974,M,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,120,N,Withdrawn
+CCC,2014B,306150,M,Scotland,A Level or Equivalent,80-90%,0-35,0,90,N,Withdrawn
+CCC,2014B,385387,F,North Region,HE Qualification,?,0-35,0,90,N,Distinction
+CCC,2014B,397506,F,South Region,Lower Than A Level,90-100%,0-35,0,120,N,Pass
+CCC,2014B,440297,F,Wales,A Level or Equivalent,90-100%,0-35,0,170,N,Withdrawn
+CCC,2014B,483275,M,South East Region,A Level or Equivalent,80-90%,0-35,0,90,N,Pass
+CCC,2014B,510914,M,Wales,HE Qualification,60-70%,35-55,0,60,N,Withdrawn
+CCC,2014B,518116,M,South Region,Lower Than A Level,10-20,0-35,0,60,N,Fail
+CCC,2014B,528083,M,South East Region,A Level or Equivalent,90-100%,0-35,0,60,N,Withdrawn
+CCC,2014B,536261,M,West Midlands Region,A Level or Equivalent,40-50%,0-35,0,60,N,Pass
+CCC,2014B,552913,M,London Region,Lower Than A Level,20-30%,0-35,0,150,N,Pass
+CCC,2014B,556587,M,London Region,A Level or Equivalent,10-20,35-55,0,60,N,Fail
+CCC,2014B,560114,M,North Western Region,A Level or Equivalent,10-20,0-35,0,30,Y,Pass
+CCC,2014B,571776,M,North Region,A Level or Equivalent,?,0-35,0,120,N,Pass
+CCC,2014B,579340,M,South Region,Lower Than A Level,60-70%,0-35,0,90,N,Withdrawn
+CCC,2014B,579550,M,Wales,A Level or Equivalent,20-30%,0-35,0,120,Y,Pass
+CCC,2014B,587783,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,120,N,Pass
+CCC,2014B,589023,M,North Region,A Level or Equivalent,?,0-35,0,60,N,Withdrawn
+CCC,2014B,589894,M,Scotland,A Level or Equivalent,80-90%,0-35,0,60,N,Withdrawn
+CCC,2014B,602398,M,West Midlands Region,A Level or Equivalent,30-40%,0-35,0,60,N,Fail
+CCC,2014B,612381,F,East Anglian Region,HE Qualification,30-40%,35-55,0,60,N,Withdrawn
+CCC,2014B,614265,M,South Region,Lower Than A Level,50-60%,35-55,0,120,Y,Withdrawn
+CCC,2014B,614804,M,Scotland,A Level or Equivalent,0-10%,0-35,0,90,Y,Withdrawn
+CCC,2014B,622398,M,North Western Region,HE Qualification,0-10%,0-35,0,60,N,Withdrawn
+CCC,2014B,622804,M,East Midlands Region,A Level or Equivalent,30-40%,0-35,0,30,N,Withdrawn
+CCC,2014B,623347,M,Ireland,Post Graduate Qualification,?,0-35,0,90,N,Distinction
+CCC,2014B,625782,M,London Region,A Level or Equivalent,10-20,0-35,0,60,N,Pass
+CCC,2014B,627307,M,South West Region,HE Qualification,80-90%,0-35,0,90,N,Withdrawn
+CCC,2014B,627933,M,Scotland,A Level or Equivalent,90-100%,0-35,0,120,Y,Fail
+CCC,2014B,632836,F,London Region,Lower Than A Level,20-30%,0-35,0,30,N,Distinction
+CCC,2014B,633330,M,South East Region,A Level or Equivalent,80-90%,0-35,0,60,N,Fail
+CCC,2014B,634570,M,East Anglian Region,HE Qualification,80-90%,35-55,0,60,N,Pass
+CCC,2014B,1047645,F,South East Region,A Level or Equivalent,20-30%,35-55,0,150,N,Withdrawn
+CCC,2014B,1672690,M,South East Region,HE Qualification,90-100%,35-55,0,30,N,Fail
+CCC,2014B,1894419,M,London Region,A Level or Equivalent,80-90%,35-55,0,60,N,Withdrawn
+CCC,2014B,2471283,M,Scotland,Post Graduate Qualification,90-100%,35-55,0,30,N,Pass
+CCC,2014B,2605030,M,Yorkshire Region,HE Qualification,0-10%,35-55,0,150,N,Withdrawn
+CCC,2014J,132423,M,London Region,A Level or Equivalent,40-50%,0-35,0,240,N,Withdrawn
+CCC,2014J,314555,F,South Region,A Level or Equivalent,30-40%,0-35,1,120,Y,Withdrawn
+CCC,2014J,465764,F,East Midlands Region,Lower Than A Level,30-40%,35-55,1,60,Y,Withdrawn
+CCC,2014J,493416,M,South West Region,Lower Than A Level,40-50%,0-35,0,90,N,Pass
+CCC,2014J,498828,M,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,120,N,Pass
+CCC,2014J,502353,M,South West Region,Lower Than A Level,60-70%,0-35,0,120,N,Withdrawn
+CCC,2014J,507671,F,North Western Region,A Level or Equivalent,20-30%,0-35,1,30,N,Withdrawn
+CCC,2014J,510460,M,North Region,HE Qualification,30-40%,35-55,0,60,N,Withdrawn
+CCC,2014J,526741,F,East Midlands Region,A Level or Equivalent,70-80%,35-55,0,30,N,Fail
+CCC,2014J,530663,F,South Region,A Level or Equivalent,50-60%,0-35,0,150,N,Pass
+CCC,2014J,577279,M,East Anglian Region,HE Qualification,60-70%,35-55,0,60,N,Distinction
+CCC,2014J,581914,M,Scotland,HE Qualification,0-10%,0-35,0,90,N,Withdrawn
+CCC,2014J,591655,M,North Region,Lower Than A Level,70-80%,0-35,1,90,N,Fail
+CCC,2014J,610622,F,East Midlands Region,Lower Than A Level,0-10%,0-35,0,210,N,Withdrawn
+CCC,2014J,611593,M,South Region,Post Graduate Qualification,90-100%,35-55,0,60,N,Distinction
+CCC,2014J,613644,M,South West Region,A Level or Equivalent,40-50%,0-35,0,60,N,Withdrawn
+CCC,2014J,615225,F,East Midlands Region,Lower Than A Level,80-90%,0-35,0,90,N,Withdrawn
+CCC,2014J,635410,M,South Region,A Level or Equivalent,40-50%,0-35,0,150,Y,Withdrawn
+CCC,2014J,646351,F,Wales,A Level or Equivalent,40-50%,35-55,0,90,N,Distinction
+CCC,2014J,646413,F,East Midlands Region,Lower Than A Level,30-40%,0-35,0,120,N,Pass
+CCC,2014J,647083,M,Yorkshire Region,A Level or Equivalent,10-20,0-35,0,180,N,Fail
+CCC,2014J,648161,F,East Anglian Region,Post Graduate Qualification,90-100%,35-55,0,120,N,Pass
+CCC,2014J,649394,M,West Midlands Region,A Level or Equivalent,30-40%,0-35,0,120,N,Withdrawn
+CCC,2014J,679468,M,North Region,Post Graduate Qualification,?,0-35,0,120,N,Withdrawn
+CCC,2014J,681235,F,West Midlands Region,Lower Than A Level,10-20,0-35,0,120,N,Pass
+CCC,2014J,682259,M,Wales,A Level or Equivalent,20-30%,0-35,0,60,N,Fail
+CCC,2014J,685206,M,London Region,A Level or Equivalent,30-40%,0-35,0,120,N,Distinction
+CCC,2014J,685802,M,South West Region,Lower Than A Level,10-20,0-35,0,120,N,Withdrawn
+CCC,2014J,688297,M,South West Region,A Level or Equivalent,90-100%,0-35,0,120,N,Withdrawn
+CCC,2014J,692105,M,Scotland,HE Qualification,40-50%,0-35,0,60,N,Distinction
+CCC,2014J,695915,M,East Midlands Region,A Level or Equivalent,80-90%,0-35,0,60,N,Fail
+CCC,2014J,1101190,M,North Western Region,HE Qualification,30-40%,35-55,0,60,N,Pass
+CCC,2014J,1897054,F,London Region,A Level or Equivalent,20-30%,35-55,0,30,N,Pass
+CCC,2014J,2142516,F,Scotland,Lower Than A Level,10-20,35-55,0,30,N,Pass
+CCC,2014J,2366117,M,Ireland,Lower Than A Level,?,35-55,0,30,N,Distinction
+CCC,2014J,2424697,F,East Anglian Region,A Level or Equivalent,70-80%,0-35,0,60,N,Withdrawn
+CCC,2014J,2520539,M,South West Region,A Level or Equivalent,50-60%,35-55,0,110,N,Pass
+CCC,2014J,2533650,F,South West Region,Lower Than A Level,60-70%,0-35,0,60,N,Fail
+CCC,2014J,2590948,F,West Midlands Region,A Level or Equivalent,40-50%,0-35,1,60,N,Fail
+CCC,2014J,2630469,M,South East Region,HE Qualification,80-90%,35-55,0,75,N,Withdrawn
+DDD,2013B,52014,F,Wales,Lower Than A Level,0-10%,35-55,2,120,N,Fail
+DDD,2013B,60135,F,West Midlands Region,A Level or Equivalent,?,0-35,0,60,N,Pass
+DDD,2013B,117435,M,South West Region,Lower Than A Level,30-40%,0-35,0,90,Y,Withdrawn
+DDD,2013B,165421,M,Ireland,HE Qualification,?,35-55,0,60,N,Fail
+DDD,2013B,283783,F,East Midlands Region,A Level or Equivalent,70-80%,0-35,1,60,N,Withdrawn
+DDD,2013B,383701,F,London Region,Lower Than A Level,0-10%,0-35,1,120,N,Fail
+DDD,2013B,410886,F,Scotland,A Level or Equivalent,90-100%,0-35,0,60,N,Pass
+DDD,2013B,471781,F,Scotland,A Level or Equivalent,60-70%,0-35,1,120,N,Withdrawn
+DDD,2013B,475619,M,Scotland,HE Qualification,40-50%,35-55,0,60,N,Withdrawn
+DDD,2013B,480225,F,East Anglian Region,Lower Than A Level,10-20,0-35,1,120,N,Fail
+DDD,2013B,485943,F,East Anglian Region,No Formal quals,10-20,0-35,0,60,N,Withdrawn
+DDD,2013B,487711,F,London Region,HE Qualification,0-10%,0-35,0,120,N,Distinction
+DDD,2013B,493365,M,North Western Region,A Level or Equivalent,0-10%,0-35,1,180,N,Withdrawn
+DDD,2013B,511271,F,West Midlands Region,Lower Than A Level,20-30%,0-35,1,120,N,Fail
+DDD,2013B,515046,M,South West Region,Lower Than A Level,30-40%,0-35,0,60,Y,Pass
+DDD,2013B,516281,M,Scotland,A Level or Equivalent,60-70%,0-35,1,120,N,Fail
+DDD,2013B,523392,F,Wales,Lower Than A Level,0-10%,35-55,0,60,N,Fail
+DDD,2013B,535215,M,North Region,Lower Than A Level,?,35-55,0,90,N,Pass
+DDD,2013B,539142,M,Scotland,A Level or Equivalent,50-60%,0-35,0,60,N,Fail
+DDD,2013B,539186,F,East Midlands Region,A Level or Equivalent,30-40%,0-35,0,120,N,Withdrawn
+DDD,2013B,539643,F,North Western Region,Lower Than A Level,0-10%,0-35,0,60,N,Pass
+DDD,2013B,543060,F,West Midlands Region,A Level or Equivalent,60-70%,0-35,0,90,N,Pass
+DDD,2013B,544367,M,London Region,A Level or Equivalent,50-60%,0-35,0,60,N,Fail
+DDD,2013B,546339,F,Scotland,A Level or Equivalent,30-40%,0-35,0,60,Y,Withdrawn
+DDD,2013B,549334,M,North Region,Lower Than A Level,0-10%,0-35,0,60,N,Withdrawn
+DDD,2013B,551334,F,South East Region,A Level or Equivalent,60-70%,0-35,0,60,N,Pass
+DDD,2013B,553275,F,East Midlands Region,Lower Than A Level,30-40%,0-35,0,60,N,Pass
+DDD,2013B,554446,F,North Western Region,Lower Than A Level,70-80%,0-35,0,60,N,Pass
+DDD,2013B,556308,F,West Midlands Region,Lower Than A Level,0-10%,0-35,0,60,N,Withdrawn
+DDD,2013B,556389,M,London Region,HE Qualification,70-80%,0-35,0,60,N,Pass
+DDD,2013B,557467,F,London Region,A Level or Equivalent,40-50%,0-35,0,60,N,Withdrawn
+DDD,2013B,558817,F,South Region,A Level or Equivalent,70-80%,0-35,0,60,N,Withdrawn
+DDD,2013B,559282,M,South Region,A Level or Equivalent,70-80%,0-35,0,60,N,Distinction
+DDD,2013B,559459,F,Scotland,HE Qualification,60-70%,0-35,0,60,N,Fail
+DDD,2013B,559612,M,North Region,HE Qualification,?,0-35,0,60,N,Fail
+DDD,2013B,559823,M,North Western Region,Lower Than A Level,40-50%,0-35,0,60,N,Fail
+DDD,2013B,560024,M,East Anglian Region,A Level or Equivalent,40-50%,0-35,0,60,N,Distinction
+DDD,2013B,2227786,M,London Region,HE Qualification,30-40%,35-55,1,130,N,Fail
+DDD,2013B,2238679,M,North Western Region,HE Qualification,0-10%,35-55,1,60,N,Fail
+DDD,2013B,2298696,M,North Western Region,Lower Than A Level,0-10%,0-35,0,60,N,Withdrawn
+DDD,2013J,28046,F,Yorkshire Region,HE Qualification,10-20,35-55,0,70,N,Fail
+DDD,2013J,102850,F,South West Region,A Level or Equivalent,70-80%,35-55,0,165,N,Pass
+DDD,2013J,123957,F,North Western Region,Lower Than A Level,70-80%,0-35,0,120,N,Withdrawn
+DDD,2013J,228888,F,South Region,A Level or Equivalent,70-80%,35-55,0,90,N,Pass
+DDD,2013J,236953,F,South East Region,A Level or Equivalent,80-90%,0-35,2,60,N,Pass
+DDD,2013J,266558,M,Yorkshire Region,A Level or Equivalent,30-40%,0-35,0,90,Y,Pass
+DDD,2013J,308982,M,North Western Region,HE Qualification,60-70%,0-35,1,60,N,Withdrawn
+DDD,2013J,311474,M,South West Region,Lower Than A Level,50-60%,0-35,0,90,N,Withdrawn
+DDD,2013J,335018,F,London Region,Lower Than A Level,50-60%,0-35,1,100,N,Withdrawn
+DDD,2013J,383694,F,South West Region,Lower Than A Level,30-40%,0-35,0,60,N,Pass
+DDD,2013J,396210,M,South East Region,A Level or Equivalent,0-10%,0-35,2,60,N,Pass
+DDD,2013J,419517,M,East Anglian Region,Lower Than A Level,70-80%,0-35,0,60,N,Distinction
+DDD,2013J,480716,M,South Region,HE Qualification,90-100%,35-55,0,60,N,Pass
+DDD,2013J,482868,M,South East Region,Lower Than A Level,60-70%,0-35,0,60,N,Pass
+DDD,2013J,488680,M,South West Region,A Level or Equivalent,30-40%,35-55,1,80,N,Distinction
+DDD,2013J,496154,F,South Region,A Level or Equivalent,50-60%,35-55,0,60,N,Withdrawn
+DDD,2013J,496185,M,South West Region,A Level or Equivalent,70-80%,0-35,0,60,Y,Fail
+DDD,2013J,498877,F,South Region,A Level or Equivalent,20-30%,0-35,0,120,N,Withdrawn
+DDD,2013J,507257,M,South Region,A Level or Equivalent,20-30%,0-35,0,60,N,Fail
+DDD,2013J,510873,F,Scotland,HE Qualification,30-40%,0-35,1,120,N,Pass
+DDD,2013J,518709,M,East Midlands Region,Lower Than A Level,20-30%,0-35,0,60,N,Withdrawn
+DDD,2013J,524730,F,West Midlands Region,Lower Than A Level,90-100%,0-35,0,60,N,Withdrawn
+DDD,2013J,527427,F,Yorkshire Region,A Level or Equivalent,20-30%,0-35,0,90,N,Pass
+DDD,2013J,543723,M,South Region,HE Qualification,70-80%,35-55,0,60,N,Pass
+DDD,2013J,552313,F,Scotland,Lower Than A Level,70-80%,0-35,0,60,N,Pass
+DDD,2013J,555316,M,South West Region,Lower Than A Level,10-20,0-35,0,120,Y,Fail
+DDD,2013J,574730,M,Wales,A Level or Equivalent,30-40%,0-35,0,60,Y,Fail
+DDD,2013J,577212,M,Yorkshire Region,Lower Than A Level,40-50%,0-35,0,90,N,Fail
+DDD,2013J,581648,F,Ireland,A Level or Equivalent,?,0-35,0,180,N,Withdrawn
+DDD,2013J,590482,M,North Region,HE Qualification,?,0-35,0,60,N,Pass
+DDD,2013J,592658,M,West Midlands Region,Lower Than A Level,0-10%,35-55,0,120,N,Withdrawn
+DDD,2013J,593594,M,South West Region,Lower Than A Level,20-30%,0-35,0,90,N,Withdrawn
+DDD,2013J,594079,M,Yorkshire Region,Lower Than A Level,0-10%,0-35,0,60,N,Withdrawn
+DDD,2013J,597560,M,East Midlands Region,Lower Than A Level,60-70%,35-55,0,120,N,Pass
+DDD,2013J,598989,M,North Western Region,A Level or Equivalent,30-40%,0-35,0,60,N,Pass
+DDD,2013J,600365,M,West Midlands Region,Lower Than A Level,70-80%,0-35,0,60,N,Pass
+DDD,2013J,602706,M,South East Region,Lower Than A Level,60-70%,0-35,0,60,N,Withdrawn
+DDD,2013J,603410,M,London Region,A Level or Equivalent,20-30%,0-35,0,60,N,Fail
+DDD,2013J,2046628,M,Ireland,HE Qualification,60-70%,35-55,1,120,Y,Withdrawn
+DDD,2013J,2239650,F,East Anglian Region,HE Qualification,90-100%,35-55,0,140,N,Distinction
+DDD,2014B,46753,F,East Anglian Region,A Level or Equivalent,60-70%,35-55,0,60,N,Pass
+DDD,2014B,49119,M,Ireland,HE Qualification,?,0-35,0,90,N,Withdrawn
+DDD,2014B,76081,F,East Midlands Region,Lower Than A Level,60-70%,0-35,0,150,Y,Withdrawn
+DDD,2014B,236015,M,West Midlands Region,HE Qualification,50-60%,0-35,0,60,N,Withdrawn
+DDD,2014B,277166,F,East Midlands Region,A Level or Equivalent,50-60%,0-35,1,90,Y,Pass
+DDD,2014B,387963,M,Scotland,HE Qualification,80-90%,0-35,0,60,N,Distinction
+DDD,2014B,469614,M,Wales,Lower Than A Level,10-20,0-35,0,90,N,Pass
+DDD,2014B,513687,M,North Western Region,Lower Than A Level,20-30%,35-55,2,120,N,Pass
+DDD,2014B,531069,M,East Anglian Region,Lower Than A Level,60-70%,35-55,2,120,Y,Withdrawn
+DDD,2014B,539186,F,East Midlands Region,A Level or Equivalent,30-40%,0-35,2,120,N,Fail
+DDD,2014B,544499,F,Wales,Lower Than A Level,10-20,0-35,2,180,N,Withdrawn
+DDD,2014B,558629,M,South West Region,Lower Than A Level,30-40%,0-35,0,60,N,Fail
+DDD,2014B,559328,M,West Midlands Region,Lower Than A Level,40-50%,35-55,0,60,N,Pass
+DDD,2014B,561913,M,Scotland,HE Qualification,0-10%,35-55,0,60,N,Pass
+DDD,2014B,570215,F,North Western Region,Lower Than A Level,20-30%,0-35,0,60,Y,Pass
+DDD,2014B,577954,F,South Region,Lower Than A Level,40-50%,0-35,0,150,Y,Withdrawn
+DDD,2014B,591100,F,South West Region,A Level or Equivalent,60-70%,0-35,0,60,N,Withdrawn
+DDD,2014B,593657,M,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,N,Distinction
+DDD,2014B,604027,M,Wales,A Level or Equivalent,50-60%,0-35,1,135,N,Withdrawn
+DDD,2014B,612111,F,East Anglian Region,Lower Than A Level,50-60%,0-35,0,60,N,Withdrawn
+DDD,2014B,614025,M,Wales,A Level or Equivalent,90-100%,0-35,0,60,N,Withdrawn
+DDD,2014B,614649,M,Wales,Lower Than A Level,70-80%,0-35,0,60,N,Fail
+DDD,2014B,614879,M,North Western Region,Lower Than A Level,60-70%,0-35,0,120,N,Withdrawn
+DDD,2014B,622413,F,South Region,Lower Than A Level,20-30%,0-35,0,60,N,Pass
+DDD,2014B,622724,M,South East Region,Lower Than A Level,70-80%,0-35,0,60,N,Pass
+DDD,2014B,623931,F,London Region,HE Qualification,10-20,0-35,0,60,N,Pass
+DDD,2014B,627879,M,South West Region,A Level or Equivalent,60-70%,0-35,0,60,N,Pass
+DDD,2014B,628150,M,North Western Region,Lower Than A Level,0-10%,0-35,0,60,N,Withdrawn
+DDD,2014B,628347,F,South Region,A Level or Equivalent,40-50%,0-35,0,60,N,Pass
+DDD,2014B,628386,M,South West Region,A Level or Equivalent,60-70%,0-35,0,60,Y,Pass
+DDD,2014B,630009,F,North Western Region,Lower Than A Level,20-30%,0-35,0,60,N,Withdrawn
+DDD,2014B,631355,M,South East Region,HE Qualification,10-20,35-55,0,60,N,Fail
+DDD,2014B,631851,M,North Region,HE Qualification,?,0-35,0,60,N,Distinction
+DDD,2014B,632898,M,East Anglian Region,Lower Than A Level,50-60%,0-35,0,60,N,Fail
+DDD,2014B,634106,M,South West Region,A Level or Equivalent,30-40%,35-55,0,90,N,Pass
+DDD,2014B,634246,F,Wales,A Level or Equivalent,0-10%,0-35,0,60,N,Pass
+DDD,2014B,635100,M,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,60,N,Pass
+DDD,2014B,1612600,M,South East Region,Lower Than A Level,10-20,35-55,0,90,N,Pass
+DDD,2014B,1951727,M,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,60,N,Pass
+DDD,2014B,2621984,M,Yorkshire Region,A Level or Equivalent,70-80%,0-35,0,60,N,Withdrawn
+DDD,2014J,58731,F,South West Region,A Level or Equivalent,40-50%,0-35,1,110,Y,Pass
+DDD,2014J,100561,M,East Anglian Region,Lower Than A Level,70-80%,0-35,1,60,N,Fail
+DDD,2014J,132511,F,East Anglian Region,A Level or Equivalent,0-10%,0-35,0,120,N,Fail
+DDD,2014J,152320,M,South Region,A Level or Equivalent,80-90%,0-35,1,90,Y,Pass
+DDD,2014J,154073,M,South East Region,A Level or Equivalent,80-90%,0-35,0,90,N,Fail
+DDD,2014J,531646,M,South Region,Lower Than A Level,80-90%,0-35,0,60,N,Fail
+DDD,2014J,556514,F,London Region,Lower Than A Level,50-60%,0-35,0,60,N,Pass
+DDD,2014J,563453,M,East Midlands Region,Lower Than A Level,70-80%,35-55,0,60,N,Pass
+DDD,2014J,566300,M,Wales,Lower Than A Level,60-70%,0-35,0,60,N,Pass
+DDD,2014J,572434,M,North Region,A Level or Equivalent,0-10%,0-35,0,60,N,Pass
+DDD,2014J,573969,F,North Western Region,Lower Than A Level,70-80%,0-35,0,60,N,Pass
+DDD,2014J,576515,M,East Anglian Region,HE Qualification,60-70%,0-35,0,60,N,Pass
+DDD,2014J,605859,M,East Anglian Region,Lower Than A Level,80-90%,0-35,1,60,N,Fail
+DDD,2014J,611588,M,East Anglian Region,A Level or Equivalent,70-80%,0-35,0,120,N,Withdrawn
+DDD,2014J,616862,F,North Western Region,A Level or Equivalent,30-40%,0-35,1,60,Y,Withdrawn
+DDD,2014J,627097,F,North Western Region,A Level or Equivalent,0-10%,0-35,0,120,N,Pass
+DDD,2014J,631960,M,Yorkshire Region,A Level or Equivalent,20-30%,0-35,0,150,N,Withdrawn
+DDD,2014J,637064,M,London Region,A Level or Equivalent,10-20,0-35,0,60,N,Fail
+DDD,2014J,643758,M,South West Region,A Level or Equivalent,30-40%,0-35,0,120,N,Pass
+DDD,2014J,645322,F,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,120,N,Withdrawn
+DDD,2014J,650850,F,South West Region,A Level or Equivalent,20-30%,0-35,0,180,N,Fail
+DDD,2014J,651176,M,North Western Region,Lower Than A Level,20-30%,0-35,0,60,N,Fail
+DDD,2014J,651728,M,Scotland,A Level or Equivalent,50-60%,0-35,0,60,Y,Withdrawn
+DDD,2014J,675052,F,North Western Region,A Level or Equivalent,30-40%,35-55,0,120,Y,Withdrawn
+DDD,2014J,678262,F,South West Region,A Level or Equivalent,60-70%,0-35,0,120,N,Withdrawn
+DDD,2014J,678382,M,South West Region,Lower Than A Level,30-40%,0-35,0,120,N,Withdrawn
+DDD,2014J,678941,M,South West Region,HE Qualification,80-90%,35-55,0,120,N,Distinction
+DDD,2014J,680017,M,South Region,A Level or Equivalent,50-60%,0-35,0,60,N,Pass
+DDD,2014J,680414,M,East Midlands Region,A Level or Equivalent,10-20,0-35,0,80,N,Fail
+DDD,2014J,680981,M,Yorkshire Region,Lower Than A Level,20-30%,0-35,0,120,N,Withdrawn
+DDD,2014J,681211,M,South West Region,A Level or Equivalent,70-80%,0-35,0,60,N,Pass
+DDD,2014J,683091,F,North Region,HE Qualification,?,35-55,0,60,N,Distinction
+DDD,2014J,690783,M,Scotland,Lower Than A Level,70-80%,0-35,0,120,N,Fail
+DDD,2014J,1624025,F,East Anglian Region,A Level or Equivalent,70-80%,35-55,1,60,N,Pass
+DDD,2014J,1782581,F,East Anglian Region,Lower Than A Level,40-50%,35-55,1,60,N,Fail
+DDD,2014J,2055671,F,East Midlands Region,A Level or Equivalent,90-100%,35-55,0,60,N,Withdrawn
+DDD,2014J,2257853,M,North Western Region,A Level or Equivalent,60-70%,35-55,0,120,N,Pass
+DDD,2014J,2588215,M,North Western Region,Lower Than A Level,10-20,0-35,2,60,Y,Fail
+DDD,2014J,2588655,M,Scotland,Lower Than A Level,50-60%,0-35,2,60,N,Fail
+DDD,2014J,2672908,M,East Midlands Region,A Level or Equivalent,40-50%,0-35,0,120,N,Withdrawn
+EEE,2013J,117197,F,South Region,A Level or Equivalent,40-50%,0-35,0,130,N,Pass
+EEE,2013J,146125,M,Yorkshire Region,Lower Than A Level,80-90%,0-35,0,60,N,Withdrawn
+EEE,2013J,165509,M,Yorkshire Region,A Level or Equivalent,0-10%,0-35,0,90,N,Pass
+EEE,2013J,195234,M,Scotland,Lower Than A Level,90-100%,0-35,0,30,N,Fail
+EEE,2013J,269764,M,Scotland,HE Qualification,60-70%,0-35,0,215,N,Pass
+EEE,2013J,306150,M,Scotland,A Level or Equivalent,80-90%,0-35,0,90,N,Pass
+EEE,2013J,339353,M,East Midlands Region,A Level or Equivalent,70-80%,0-35,0,120,N,Withdrawn
+EEE,2013J,369119,M,West Midlands Region,Lower Than A Level,0-10%,0-35,0,90,N,Fail
+EEE,2013J,378920,M,West Midlands Region,Lower Than A Level,20-30%,0-35,0,60,N,Distinction
+EEE,2013J,425274,M,North Region,Lower Than A Level,?,0-35,0,90,N,Pass
+EEE,2013J,512693,M,East Anglian Region,HE Qualification,20-30%,35-55,0,60,N,Withdrawn
+EEE,2013J,522484,M,West Midlands Region,A Level or Equivalent,30-40%,0-35,0,60,N,Distinction
+EEE,2013J,524631,M,Scotland,A Level or Equivalent,60-70%,0-35,0,30,N,Fail
+EEE,2013J,530360,M,South Region,Lower Than A Level,70-80%,35-55,0,30,N,Fail
+EEE,2013J,550393,M,Yorkshire Region,Lower Than A Level,20-30%,0-35,0,60,N,Pass
+EEE,2013J,554052,M,North Region,HE Qualification,0-10%,0-35,0,30,N,Distinction
+EEE,2013J,556177,M,East Anglian Region,A Level or Equivalent,20-30%,35-55,0,90,N,Pass
+EEE,2013J,569358,M,Scotland,HE Qualification,40-50%,0-35,0,30,N,Pass
+EEE,2013J,572396,M,South West Region,Lower Than A Level,60-70%,0-35,0,60,N,Pass
+EEE,2013J,573244,M,South East Region,A Level or Equivalent,90-100%,0-35,0,60,N,Withdrawn
+EEE,2013J,580719,F,Scotland,HE Qualification,80-90%,35-55,0,60,N,Distinction
+EEE,2013J,584414,M,Wales,A Level or Equivalent,50-60%,35-55,0,60,N,Pass
+EEE,2013J,586060,M,South Region,Lower Than A Level,20-30%,0-35,0,60,N,Fail
+EEE,2013J,586132,M,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,60,N,Fail
+EEE,2013J,586137,M,North Region,HE Qualification,?,0-35,0,30,N,Pass
+EEE,2013J,586921,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,60,N,Pass
+EEE,2013J,588583,M,London Region,HE Qualification,30-40%,0-35,0,60,N,Fail
+EEE,2013J,588942,M,West Midlands Region,HE Qualification,90-100%,0-35,0,60,N,Fail
+EEE,2013J,593787,M,Yorkshire Region,Lower Than A Level,0-10%,0-35,0,60,N,Fail
+EEE,2013J,593845,M,North Western Region,Lower Than A Level,50-60%,0-35,0,60,N,Fail
+EEE,2013J,595781,F,North Region,A Level or Equivalent,30-40%,0-35,0,60,N,Pass
+EEE,2013J,601182,M,Scotland,Lower Than A Level,50-60%,0-35,0,60,N,Pass
+EEE,2013J,602398,M,West Midlands Region,A Level or Equivalent,30-40%,0-35,0,60,N,Fail
+EEE,2013J,608884,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,60,N,Pass
+EEE,2013J,610503,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,Pass
+EEE,2013J,611049,M,North Region,A Level or Equivalent,80-90%,0-35,0,60,N,Distinction
+EEE,2013J,611255,M,Ireland,A Level or Equivalent,?,35-55,0,60,N,Pass
+EEE,2013J,1930644,M,Scotland,Lower Than A Level,50-60%,35-55,0,90,N,Pass
+EEE,2013J,2252437,M,North Western Region,Lower Than A Level,0-10%,35-55,0,60,N,Pass
+EEE,2013J,2615849,M,South Region,Lower Than A Level,50-60%,0-35,0,90,N,Pass
+EEE,2014B,83219,F,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,60,N,Pass
+EEE,2014B,185057,M,Ireland,HE Qualification,?,0-35,0,30,N,Pass
+EEE,2014B,197730,M,Scotland,HE Qualification,90-100%,35-55,1,100,N,Pass
+EEE,2014B,237934,M,Scotland,HE Qualification,80-90%,0-35,0,60,N,Fail
+EEE,2014B,407428,M,West Midlands Region,Lower Than A Level,30-40%,0-35,0,60,N,Fail
+EEE,2014B,413891,M,Wales,A Level or Equivalent,0-10%,0-35,0,30,N,Fail
+EEE,2014B,417547,M,South Region,Lower Than A Level,90-100%,0-35,0,30,N,Pass
+EEE,2014B,446077,M,East Midlands Region,Lower Than A Level,80-90%,35-55,0,30,N,Fail
+EEE,2014B,480928,M,Yorkshire Region,Lower Than A Level,90-100%,0-35,0,150,Y,Withdrawn
+EEE,2014B,503872,M,North Western Region,A Level or Equivalent,70-80%,0-35,0,60,N,Fail
+EEE,2014B,511199,M,South Region,A Level or Equivalent,40-50%,35-55,0,30,N,Fail
+EEE,2014B,519589,M,Wales,A Level or Equivalent,20-30%,0-35,0,60,N,Fail
+EEE,2014B,524386,M,West Midlands Region,A Level or Equivalent,70-80%,0-35,1,120,N,Fail
+EEE,2014B,543924,M,South Region,A Level or Equivalent,10-20,0-35,0,60,N,Fail
+EEE,2014B,573558,M,North Region,A Level or Equivalent,50-60%,0-35,0,60,N,Pass
+EEE,2014B,577352,M,East Anglian Region,Lower Than A Level,0-10%,0-35,1,120,N,Fail
+EEE,2014B,588274,M,West Midlands Region,A Level or Equivalent,70-80%,35-55,0,120,N,Distinction
+EEE,2014B,599263,M,Yorkshire Region,A Level or Equivalent,60-70%,0-35,1,120,N,Fail
+EEE,2014B,606350,M,East Anglian Region,A Level or Equivalent,10-20,0-35,1,150,N,Fail
+EEE,2014B,613790,M,Scotland,HE Qualification,50-60%,35-55,0,30,N,Withdrawn
+EEE,2014B,616407,M,Wales,Lower Than A Level,70-80%,35-55,0,60,N,Withdrawn
+EEE,2014B,617355,F,South Region,Lower Than A Level,30-40%,0-35,0,60,N,Pass
+EEE,2014B,619927,M,South West Region,Lower Than A Level,30-40%,0-35,0,30,N,Distinction
+EEE,2014B,620977,M,South West Region,A Level or Equivalent,80-90%,0-35,0,60,N,Withdrawn
+EEE,2014B,625841,M,North Western Region,A Level or Equivalent,20-30%,0-35,0,60,N,Fail
+EEE,2014B,626444,M,Yorkshire Region,A Level or Equivalent,50-60%,0-35,0,60,N,Withdrawn
+EEE,2014B,627961,M,Wales,Lower Than A Level,40-50%,0-35,0,30,N,Fail
+EEE,2014B,628366,M,Scotland,Lower Than A Level,40-50%,0-35,0,60,N,Withdrawn
+EEE,2014B,629906,M,North Western Region,Lower Than A Level,0-10%,35-55,0,60,Y,Fail
+EEE,2014B,630722,M,North Western Region,Lower Than A Level,60-70%,0-35,0,30,N,Pass
+EEE,2014B,631453,M,South Region,A Level or Equivalent,50-60%,0-35,0,60,N,Pass
+EEE,2014B,631509,M,Scotland,Lower Than A Level,50-60%,35-55,0,30,N,Pass
+EEE,2014B,632641,F,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,60,N,Pass
+EEE,2014B,633310,M,East Midlands Region,A Level or Equivalent,40-50%,0-35,0,60,N,Pass
+EEE,2014B,635041,M,East Midlands Region,A Level or Equivalent,50-60%,35-55,0,60,N,Pass
+EEE,2014B,1828112,M,West Midlands Region,A Level or Equivalent,10-20,35-55,0,60,N,Fail
+EEE,2014B,1861830,M,South West Region,Lower Than A Level,50-60%,35-55,1,70,N,Pass
+EEE,2014B,1908526,M,Scotland,HE Qualification,20-30%,35-55,0,60,N,Fail
+EEE,2014B,2567038,M,Scotland,A Level or Equivalent,90-100%,0-35,0,60,N,Distinction
+EEE,2014B,2632165,M,Wales,A Level or Equivalent,70-80%,0-35,0,60,N,Pass
+EEE,2014J,126450,M,North Western Region,A Level or Equivalent,20-30%,0-35,0,60,N,Pass
+EEE,2014J,243926,M,East Midlands Region,A Level or Equivalent,40-50%,0-35,0,90,N,Fail
+EEE,2014J,316454,F,North Western Region,Lower Than A Level,0-10%,0-35,0,120,Y,Withdrawn
+EEE,2014J,425858,M,London Region,Lower Than A Level,30-40%,0-35,0,60,Y,Fail
+EEE,2014J,491170,M,London Region,A Level or Equivalent,10-20,0-35,0,30,N,Pass
+EEE,2014J,573600,M,Scotland,Lower Than A Level,70-80%,0-35,0,60,N,Withdrawn
+EEE,2014J,579283,M,South Region,Lower Than A Level,?,0-35,0,90,N,Distinction
+EEE,2014J,592338,F,South Region,A Level or Equivalent,70-80%,0-35,0,60,N,Pass
+EEE,2014J,596855,M,South West Region,Lower Than A Level,60-70%,0-35,0,60,N,Withdrawn
+EEE,2014J,599429,M,Yorkshire Region,A Level or Equivalent,0-10%,0-35,0,90,N,Fail
+EEE,2014J,600898,M,West Midlands Region,A Level or Equivalent,10-20,0-35,0,90,N,Withdrawn
+EEE,2014J,605129,M,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,60,N,Pass
+EEE,2014J,634879,M,London Region,A Level or Equivalent,50-60%,35-55,0,90,N,Pass
+EEE,2014J,634957,M,London Region,Lower Than A Level,20-30%,35-55,0,60,N,Withdrawn
+EEE,2014J,635325,M,East Anglian Region,Lower Than A Level,50-60%,0-35,0,30,N,Pass
+EEE,2014J,643644,M,North Western Region,Lower Than A Level,70-80%,0-35,0,60,N,Fail
+EEE,2014J,644113,M,East Midlands Region,A Level or Equivalent,50-60%,0-35,0,60,N,Distinction
+EEE,2014J,645847,M,South West Region,HE Qualification,60-70%,35-55,0,90,N,Withdrawn
+EEE,2014J,648001,M,Yorkshire Region,Lower Than A Level,70-80%,0-35,0,60,N,Distinction
+EEE,2014J,648654,M,West Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,Pass
+EEE,2014J,649506,M,Scotland,A Level or Equivalent,50-60%,0-35,0,90,N,Fail
+EEE,2014J,649861,M,North Western Region,Lower Than A Level,0-10%,0-35,0,30,N,Withdrawn
+EEE,2014J,651156,M,Yorkshire Region,A Level or Equivalent,0-10%,0-35,0,120,N,Withdrawn
+EEE,2014J,656578,M,Scotland,A Level or Equivalent,80-90%,0-35,0,60,N,Pass
+EEE,2014J,675663,M,Scotland,A Level or Equivalent,50-60%,0-35,0,30,N,Fail
+EEE,2014J,677197,M,Scotland,Lower Than A Level,0-10%,0-35,0,60,N,Fail
+EEE,2014J,681095,M,Scotland,A Level or Equivalent,90-100%,0-35,0,30,N,Withdrawn
+EEE,2014J,684511,M,West Midlands Region,Lower Than A Level,0-10%,0-35,0,90,N,Pass
+EEE,2014J,685287,M,South West Region,HE Qualification,60-70%,0-35,0,60,N,Pass
+EEE,2014J,685370,M,South East Region,HE Qualification,60-70%,0-35,0,60,N,Pass
+EEE,2014J,685557,M,Scotland,HE Qualification,50-60%,0-35,0,60,N,Fail
+EEE,2014J,688924,M,Wales,A Level or Equivalent,60-70%,0-35,0,60,N,Pass
+EEE,2014J,689618,M,Scotland,A Level or Equivalent,50-60%,0-35,0,30,N,Withdrawn
+EEE,2014J,694106,M,London Region,Lower Than A Level,20-30%,0-35,0,120,N,Withdrawn
+EEE,2014J,695932,M,Ireland,Lower Than A Level,30-40%,0-35,0,30,N,Fail
+EEE,2014J,1674799,M,South Region,HE Qualification,70-80%,55<=,0,60,N,Distinction
+EEE,2014J,2442423,M,East Midlands Region,HE Qualification,40-50%,0-35,0,90,N,Pass
+EEE,2014J,2443165,F,East Anglian Region,Lower Than A Level,70-80%,35-55,0,120,N,Withdrawn
+EEE,2014J,2533383,M,South Region,HE Qualification,60-70%,35-55,0,30,N,Pass
+EEE,2014J,2550960,F,Wales,A Level or Equivalent,90-100%,35-55,0,30,N,Pass
+FFF,2013B,80886,M,North Western Region,Lower Than A Level,70-80%,35-55,0,60,N,Withdrawn
+FFF,2013B,87152,M,East Anglian Region,Lower Than A Level,20-30%,0-35,0,60,Y,Pass
+FFF,2013B,89895,M,Yorkshire Region,Lower Than A Level,40-50%,0-35,0,60,N,Pass
+FFF,2013B,134578,M,North Region,Lower Than A Level,60-70%,0-35,1,120,N,Fail
+FFF,2013B,203707,M,East Anglian Region,A Level or Equivalent,30-40%,0-35,0,60,N,Fail
+FFF,2013B,228703,M,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,60,N,Pass
+FFF,2013B,249570,F,East Midlands Region,Lower Than A Level,10-20,0-35,1,150,N,Fail
+FFF,2013B,281651,F,West Midlands Region,A Level or Equivalent,30-40%,0-35,0,180,N,Pass
+FFF,2013B,320764,M,North Western Region,Lower Than A Level,20-30%,0-35,3,180,N,Fail
+FFF,2013B,328476,M,West Midlands Region,Lower Than A Level,30-40%,0-35,0,120,N,Pass
+FFF,2013B,346207,M,Yorkshire Region,Lower Than A Level,50-60%,0-35,0,120,N,Pass
+FFF,2013B,379558,M,Scotland,A Level or Equivalent,80-90%,0-35,0,60,N,Pass
+FFF,2013B,393934,M,East Anglian Region,A Level or Equivalent,30-40%,0-35,0,120,N,Fail
+FFF,2013B,404559,M,Scotland,A Level or Equivalent,50-60%,0-35,0,60,N,Fail
+FFF,2013B,416696,F,Scotland,HE Qualification,20-30%,0-35,0,60,N,Withdrawn
+FFF,2013B,438323,M,South East Region,HE Qualification,40-50%,0-35,0,120,N,Pass
+FFF,2013B,475681,M,North Western Region,A Level or Equivalent,50-60%,0-35,0,60,N,Fail
+FFF,2013B,479892,M,South West Region,A Level or Equivalent,70-80%,0-35,0,120,N,Withdrawn
+FFF,2013B,482071,M,South Region,Lower Than A Level,80-90%,0-35,0,90,N,Pass
+FFF,2013B,482268,M,East Anglian Region,No Formal quals,20-30%,0-35,1,180,N,Fail
+FFF,2013B,504243,F,North Region,A Level or Equivalent,?,0-35,1,150,N,Pass
+FFF,2013B,512305,M,London Region,Lower Than A Level,40-50%,0-35,1,150,N,Withdrawn
+FFF,2013B,520307,M,East Anglian Region,A Level or Equivalent,80-90%,0-35,1,120,N,Withdrawn
+FFF,2013B,520711,F,London Region,Lower Than A Level,10-20,0-35,0,120,N,Fail
+FFF,2013B,526527,M,London Region,Lower Than A Level,20-30%,0-35,0,60,N,Fail
+FFF,2013B,529381,M,London Region,Lower Than A Level,30-40%,35-55,0,60,N,Withdrawn
+FFF,2013B,536593,M,Ireland,HE Qualification,70-80%,35-55,0,70,N,Pass
+FFF,2013B,540160,M,North Western Region,A Level or Equivalent,80-90%,0-35,0,60,N,Pass
+FFF,2013B,545720,M,North Region,A Level or Equivalent,40-50%,0-35,0,90,N,Fail
+FFF,2013B,545918,M,South Region,Lower Than A Level,60-70%,0-35,0,120,N,Withdrawn
+FFF,2013B,550026,F,North Region,A Level or Equivalent,50-60%,0-35,0,60,N,Pass
+FFF,2013B,550272,M,South Region,A Level or Equivalent,80-90%,0-35,0,60,N,Pass
+FFF,2013B,551058,M,South East Region,HE Qualification,10-20,0-35,0,90,N,Pass
+FFF,2013B,552648,M,North Western Region,Lower Than A Level,0-10%,0-35,0,90,N,Fail
+FFF,2013B,553404,M,East Anglian Region,Lower Than A Level,20-30%,0-35,0,120,N,Withdrawn
+FFF,2013B,560067,M,South East Region,A Level or Equivalent,40-50%,0-35,0,90,N,Fail
+FFF,2013B,1761013,M,Wales,A Level or Equivalent,50-60%,35-55,0,60,N,Pass
+FFF,2013B,2054019,M,Scotland,HE Qualification,80-90%,35-55,0,90,N,Pass
+FFF,2013B,2108821,M,Scotland,HE Qualification,90-100%,35-55,2,120,N,Pass
+FFF,2013B,2392327,F,Scotland,Lower Than A Level,90-100%,0-35,0,60,N,Fail
+FFF,2013J,160720,M,Wales,Lower Than A Level,0-10%,0-35,1,90,N,Withdrawn
+FFF,2013J,192680,M,South West Region,Lower Than A Level,30-40%,0-35,0,90,N,Pass
+FFF,2013J,235706,M,West Midlands Region,Lower Than A Level,20-30%,0-35,1,60,N,Fail
+FFF,2013J,255310,M,East Midlands Region,HE Qualification,80-90%,0-35,0,90,N,Pass
+FFF,2013J,268153,M,North Western Region,A Level or Equivalent,60-70%,0-35,0,90,N,Pass
+FFF,2013J,330723,M,Wales,A Level or Equivalent,40-50%,0-35,1,60,N,Withdrawn
+FFF,2013J,352083,M,West Midlands Region,A Level or Equivalent,10-20,35-55,0,60,N,Withdrawn
+FFF,2013J,369208,M,East Midlands Region,Lower Than A Level,10-20,0-35,0,60,N,Pass
+FFF,2013J,380435,F,East Midlands Region,HE Qualification,30-40%,0-35,0,120,N,Distinction
+FFF,2013J,397506,F,South Region,Lower Than A Level,90-100%,0-35,0,120,N,Pass
+FFF,2013J,479828,M,East Midlands Region,A Level or Equivalent,90-100%,0-35,2,150,N,Pass
+FFF,2013J,491688,M,South East Region,Lower Than A Level,30-40%,0-35,0,210,Y,Withdrawn
+FFF,2013J,494191,M,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,60,N,Withdrawn
+FFF,2013J,517731,F,South West Region,A Level or Equivalent,50-60%,0-35,0,150,N,Pass
+FFF,2013J,532895,M,South Region,Lower Than A Level,50-60%,0-35,0,60,N,Withdrawn
+FFF,2013J,551557,M,Yorkshire Region,A Level or Equivalent,20-30%,0-35,0,120,N,Pass
+FFF,2013J,558484,M,South Region,A Level or Equivalent,90-100%,0-35,0,60,N,Pass
+FFF,2013J,560703,M,Yorkshire Region,A Level or Equivalent,50-60%,35-55,0,60,N,Pass
+FFF,2013J,563742,M,East Anglian Region,Lower Than A Level,30-40%,35-55,0,60,N,Withdrawn
+FFF,2013J,574871,M,South East Region,A Level or Equivalent,0-10%,0-35,0,60,N,Withdrawn
+FFF,2013J,578199,M,Scotland,A Level or Equivalent,10-20,0-35,0,90,N,Pass
+FFF,2013J,581135,M,South East Region,A Level or Equivalent,80-90%,0-35,0,60,N,Pass
+FFF,2013J,582063,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,90,N,Pass
+FFF,2013J,584546,M,Yorkshire Region,Lower Than A Level,20-30%,0-35,0,90,N,Pass
+FFF,2013J,586781,M,South Region,HE Qualification,50-60%,35-55,0,60,N,Distinction
+FFF,2013J,587934,F,North Western Region,A Level or Equivalent,10-20,35-55,0,90,Y,Withdrawn
+FFF,2013J,589828,M,East Anglian Region,Lower Than A Level,60-70%,0-35,0,150,Y,Withdrawn
+FFF,2013J,592924,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,Pass
+FFF,2013J,593671,M,North Western Region,Lower Than A Level,10-20,35-55,0,90,Y,Fail
+FFF,2013J,595593,M,Wales,A Level or Equivalent,20-30%,0-35,0,60,Y,Fail
+FFF,2013J,596406,M,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,120,N,Fail
+FFF,2013J,599718,M,Scotland,HE Qualification,30-40%,0-35,0,90,N,Pass
+FFF,2013J,606930,M,South Region,Lower Than A Level,90-100%,0-35,0,90,N,Withdrawn
+FFF,2013J,611213,M,East Midlands Region,HE Qualification,70-80%,0-35,0,60,N,Withdrawn
+FFF,2013J,1644647,M,North Western Region,A Level or Equivalent,40-50%,35-55,0,60,N,Distinction
+FFF,2013J,1983331,M,North Western Region,HE Qualification,0-10%,35-55,0,60,N,Withdrawn
+FFF,2013J,2312279,M,West Midlands Region,Lower Than A Level,0-10%,0-35,0,60,N,Pass
+FFF,2013J,2437051,M,South West Region,A Level or Equivalent,50-60%,35-55,0,60,N,Withdrawn
+FFF,2013J,2622634,M,Ireland,A Level or Equivalent,10-20,35-55,0,60,N,Withdrawn
+FFF,2013J,2678993,M,Scotland,HE Qualification,10-20,0-35,0,60,N,Withdrawn
+FFF,2014B,74524,F,East Midlands Region,Lower Than A Level,70-80%,35-55,0,120,Y,Fail
+FFF,2014B,442753,M,North Western Region,A Level or Equivalent,0-10%,0-35,2,210,N,Withdrawn
+FFF,2014B,445947,M,Scotland,Lower Than A Level,70-80%,0-35,0,120,N,Fail
+FFF,2014B,488386,F,London Region,HE Qualification,20-30%,0-35,1,60,Y,Fail
+FFF,2014B,498006,M,South Region,A Level or Equivalent,90-100%,0-35,0,60,N,Pass
+FFF,2014B,526303,M,Ireland,HE Qualification,?,0-35,3,120,N,Pass
+FFF,2014B,533198,F,East Anglian Region,Lower Than A Level,60-70%,35-55,2,120,Y,Withdrawn
+FFF,2014B,543785,M,North Region,Lower Than A Level,?,35-55,2,270,N,Withdrawn
+FFF,2014B,572870,M,East Midlands Region,A Level or Equivalent,20-30%,35-55,0,120,N,Distinction
+FFF,2014B,579081,M,West Midlands Region,A Level or Equivalent,70-80%,0-35,1,150,N,Distinction
+FFF,2014B,583056,M,Ireland,A Level or Equivalent,60-70%,0-35,0,90,N,Withdrawn
+FFF,2014B,590548,M,South West Region,Lower Than A Level,0-10%,35-55,1,120,Y,Withdrawn
+FFF,2014B,594374,M,Yorkshire Region,Lower Than A Level,10-20,0-35,0,120,N,Fail
+FFF,2014B,595895,M,Ireland,Lower Than A Level,90-100%,0-35,1,120,N,Fail
+FFF,2014B,597386,M,Scotland,Lower Than A Level,0-10%,0-35,1,120,N,Withdrawn
+FFF,2014B,598642,M,Wales,A Level or Equivalent,60-70%,0-35,1,180,N,Pass
+FFF,2014B,607702,M,North Western Region,Lower Than A Level,10-20,0-35,1,120,N,Fail
+FFF,2014B,610775,M,South East Region,A Level or Equivalent,50-60%,0-35,0,120,N,Pass
+FFF,2014B,613417,M,Wales,Lower Than A Level,10-20,0-35,0,90,N,Fail
+FFF,2014B,614059,M,South Region,HE Qualification,90-100%,35-55,0,90,Y,Withdrawn
+FFF,2014B,616557,M,Yorkshire Region,HE Qualification,60-70%,35-55,0,60,N,Withdrawn
+FFF,2014B,616794,M,Scotland,Lower Than A Level,0-10%,35-55,0,60,N,Fail
+FFF,2014B,617343,M,London Region,A Level or Equivalent,70-80%,0-35,0,90,N,Withdrawn
+FFF,2014B,620200,M,South Region,HE Qualification,90-100%,0-35,0,60,N,Pass
+FFF,2014B,622038,F,North Western Region,HE Qualification,50-60%,35-55,0,150,N,Withdrawn
+FFF,2014B,622897,M,London Region,A Level or Equivalent,10-20,0-35,0,90,N,Withdrawn
+FFF,2014B,623948,M,South West Region,HE Qualification,40-50%,0-35,0,60,N,Pass
+FFF,2014B,624376,M,West Midlands Region,A Level or Equivalent,20-30%,0-35,0,60,N,Withdrawn
+FFF,2014B,625043,M,London Region,HE Qualification,10-20,0-35,0,60,N,Withdrawn
+FFF,2014B,629386,M,North Western Region,A Level or Equivalent,0-10%,0-35,0,60,N,Fail
+FFF,2014B,629404,M,South West Region,Lower Than A Level,20-30%,0-35,0,90,N,Withdrawn
+FFF,2014B,630654,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,90,N,Fail
+FFF,2014B,632895,M,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,60,N,Pass
+FFF,2014B,633403,M,South East Region,A Level or Equivalent,10-20,0-35,0,60,N,Fail
+FFF,2014B,633625,M,North Region,Lower Than A Level,?,0-35,0,60,N,Withdrawn
+FFF,2014B,634431,M,Yorkshire Region,A Level or Equivalent,20-30%,0-35,0,60,N,Pass
+FFF,2014B,634774,F,Scotland,Lower Than A Level,80-90%,35-55,0,60,N,Withdrawn
+FFF,2014B,634924,M,Scotland,HE Qualification,?,0-35,0,60,N,Distinction
+FFF,2014B,1450604,M,North Region,A Level or Equivalent,70-80%,35-55,0,90,N,Withdrawn
+FFF,2014B,2652268,F,West Midlands Region,A Level or Equivalent,0-10%,35-55,0,60,N,Fail
+FFF,2014J,52275,M,London Region,No Formal quals,0-10%,0-35,0,90,N,Fail
+FFF,2014J,91801,M,Yorkshire Region,Lower Than A Level,50-60%,35-55,1,60,N,Withdrawn
+FFF,2014J,107455,M,Ireland,HE Qualification,50-60%,0-35,0,120,N,Fail
+FFF,2014J,132475,F,Scotland,HE Qualification,20-30%,0-35,0,60,N,Pass
+FFF,2014J,251397,M,London Region,HE Qualification,20-30%,35-55,0,120,N,Withdrawn
+FFF,2014J,475566,M,London Region,HE Qualification,10-20,35-55,0,120,N,Withdrawn
+FFF,2014J,500618,M,East Anglian Region,A Level or Equivalent,80-90%,0-35,0,120,Y,Pass
+FFF,2014J,522082,F,North Western Region,A Level or Equivalent,0-10%,35-55,1,60,N,Pass
+FFF,2014J,564770,M,South West Region,Lower Than A Level,70-80%,0-35,2,90,N,Fail
+FFF,2014J,585825,M,Wales,Lower Than A Level,80-90%,0-35,1,60,N,Withdrawn
+FFF,2014J,588128,M,East Anglian Region,A Level or Equivalent,10-20,0-35,1,90,N,Pass
+FFF,2014J,590462,M,North Western Region,A Level or Equivalent,0-10%,0-35,1,120,N,Withdrawn
+FFF,2014J,622029,M,West Midlands Region,Lower Than A Level,50-60%,35-55,0,120,N,Withdrawn
+FFF,2014J,631681,F,North Region,Lower Than A Level,10-20,0-35,0,90,N,Pass
+FFF,2014J,643591,M,South West Region,A Level or Equivalent,30-40%,0-35,0,60,N,Distinction
+FFF,2014J,648244,F,Wales,HE Qualification,40-50%,0-35,0,120,N,Fail
+FFF,2014J,648576,M,East Midlands Region,Lower Than A Level,30-40%,0-35,0,60,N,Withdrawn
+FFF,2014J,649004,M,London Region,Lower Than A Level,30-40%,35-55,0,90,N,Pass
+FFF,2014J,649036,M,East Anglian Region,A Level or Equivalent,90-100%,0-35,0,120,N,Withdrawn
+FFF,2014J,649325,F,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,60,N,Withdrawn
+FFF,2014J,650353,M,East Anglian Region,Lower Than A Level,80-90%,0-35,0,120,N,Withdrawn
+FFF,2014J,651182,M,West Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,Pass
+FFF,2014J,656159,M,London Region,Lower Than A Level,10-20,0-35,0,60,N,Distinction
+FFF,2014J,656579,F,South West Region,A Level or Equivalent,50-60%,0-35,0,60,N,Distinction
+FFF,2014J,677221,F,Scotland,HE Qualification,30-40%,0-35,0,60,N,Distinction
+FFF,2014J,678819,M,Wales,A Level or Equivalent,40-50%,35-55,0,120,N,Distinction
+FFF,2014J,680955,M,South West Region,A Level or Equivalent,30-40%,0-35,0,60,N,Pass
+FFF,2014J,682391,M,Scotland,HE Qualification,80-90%,0-35,0,60,N,Fail
+FFF,2014J,683352,M,Yorkshire Region,Lower Than A Level,10-20,35-55,0,60,N,Pass
+FFF,2014J,684572,M,South West Region,Lower Than A Level,30-40%,0-35,0,120,N,Withdrawn
+FFF,2014J,685373,M,Yorkshire Region,No Formal quals,0-10%,0-35,0,60,N,Distinction
+FFF,2014J,685772,M,South Region,Lower Than A Level,90-100%,0-35,0,60,N,Pass
+FFF,2014J,687112,M,North Western Region,Lower Than A Level,20-30%,0-35,0,120,N,Pass
+FFF,2014J,687686,M,South Region,A Level or Equivalent,60-70%,0-35,0,120,N,Fail
+FFF,2014J,687988,M,Ireland,Lower Than A Level,90-100%,0-35,0,60,N,Pass
+FFF,2014J,1879321,M,Ireland,HE Qualification,70-80%,35-55,0,90,N,Distinction
+FFF,2014J,2035700,F,South West Region,Lower Than A Level,30-40%,35-55,0,60,N,Pass
+FFF,2014J,2649121,M,Yorkshire Region,Lower Than A Level,90-100%,0-35,0,180,N,Withdrawn
+FFF,2014J,2657913,M,London Region,Lower Than A Level,40-50%,35-55,2,60,N,Pass
+FFF,2014J,2678580,M,North Western Region,A Level or Equivalent,60-70%,0-35,0,60,N,Withdrawn
+GGG,2013J,80448,F,East Midlands Region,A Level or Equivalent,40-50%,35-55,0,30,N,Withdrawn
+GGG,2013J,82341,F,South East Region,Lower Than A Level,90-100%,0-35,0,30,Y,Distinction
+GGG,2013J,135331,F,North Region,A Level or Equivalent,20-30%,0-35,0,30,Y,Fail
+GGG,2013J,253567,M,West Midlands Region,Lower Than A Level,20-30%,35-55,0,30,N,Fail
+GGG,2013J,387550,F,London Region,Lower Than A Level,10-20,35-55,0,30,N,Fail
+GGG,2013J,404325,F,London Region,A Level or Equivalent,10-20,0-35,0,30,N,Fail
+GGG,2013J,427321,F,North Western Region,HE Qualification,50-60%,35-55,0,30,N,Fail
+GGG,2013J,473271,F,South East Region,A Level or Equivalent,60-70%,0-35,0,45,N,Pass
+GGG,2013J,473924,F,London Region,A Level or Equivalent,60-70%,35-55,0,30,N,Distinction
+GGG,2013J,493763,F,South Region,A Level or Equivalent,50-60%,0-35,0,30,N,Pass
+GGG,2013J,495276,M,South East Region,Lower Than A Level,80-90%,0-35,0,30,N,Pass
+GGG,2013J,523803,F,Yorkshire Region,Lower Than A Level,40-50%,0-35,0,90,Y,Pass
+GGG,2013J,556523,F,Scotland,A Level or Equivalent,90-100%,0-35,0,30,N,Pass
+GGG,2013J,565640,F,South Region,Lower Than A Level,60-70%,0-35,0,30,N,Pass
+GGG,2013J,575984,F,South Region,A Level or Equivalent,90-100%,35-55,0,30,N,Pass
+GGG,2013J,576948,F,South Region,Lower Than A Level,30-40%,0-35,0,30,N,Pass
+GGG,2013J,580860,F,South West Region,A Level or Equivalent,80-90%,0-35,0,30,N,Distinction
+GGG,2013J,581063,F,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,30,N,Distinction
+GGG,2013J,582460,F,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,30,Y,Pass
+GGG,2013J,583730,F,East Midlands Region,A Level or Equivalent,90-100%,35-55,0,60,N,Fail
+GGG,2013J,584733,F,South West Region,Lower Than A Level,30-40%,0-35,0,30,N,Pass
+GGG,2013J,586083,F,East Midlands Region,Lower Than A Level,10-20,0-35,0,30,N,Fail
+GGG,2013J,587283,F,South Region,Lower Than A Level,20-30%,0-35,0,30,N,Fail
+GGG,2013J,587509,M,East Midlands Region,A Level or Equivalent,80-90%,0-35,0,30,N,Fail
+GGG,2013J,589919,F,West Midlands Region,Lower Than A Level,60-70%,0-35,0,30,N,Fail
+GGG,2013J,590590,F,South West Region,Lower Than A Level,20-30%,0-35,0,30,N,Withdrawn
+GGG,2013J,591804,F,North Western Region,A Level or Equivalent,60-70%,35-55,0,30,N,Distinction
+GGG,2013J,593819,F,South West Region,A Level or Equivalent,90-100%,0-35,0,30,N,Pass
+GGG,2013J,596214,F,London Region,Lower Than A Level,80-90%,0-35,0,30,N,Fail
+GGG,2013J,597360,F,East Midlands Region,A Level or Equivalent,70-80%,35-55,0,30,N,Distinction
+GGG,2013J,599278,F,Yorkshire Region,Lower Than A Level,30-40%,0-35,0,90,N,Pass
+GGG,2013J,601275,M,East Anglian Region,Lower Than A Level,20-30%,0-35,0,30,Y,Fail
+GGG,2013J,601983,F,South West Region,A Level or Equivalent,90-100%,35-55,0,30,N,Pass
+GGG,2013J,602470,F,East Anglian Region,Lower Than A Level,70-80%,0-35,0,30,N,Pass
+GGG,2013J,604498,F,Yorkshire Region,No Formal quals,30-40%,0-35,0,30,N,Pass
+GGG,2013J,605225,M,London Region,A Level or Equivalent,10-20,0-35,0,30,N,Pass
+GGG,2013J,607337,F,East Anglian Region,No Formal quals,40-50%,0-35,0,30,N,Fail
+GGG,2013J,1347253,F,West Midlands Region,Lower Than A Level,0-10%,35-55,0,30,N,Pass
+GGG,2013J,1828078,F,East Midlands Region,A Level or Equivalent,30-40%,35-55,0,30,Y,Fail
+GGG,2013J,2540288,F,South Region,A Level or Equivalent,50-60%,0-35,0,30,N,Fail
+GGG,2014B,160945,F,East Anglian Region,HE Qualification,30-40%,0-35,0,30,N,Pass
+GGG,2014B,282388,M,East Midlands Region,Lower Than A Level,60-70%,35-55,0,30,N,Fail
+GGG,2014B,345881,F,West Midlands Region,A Level or Equivalent,0-10%,0-35,1,60,N,Pass
+GGG,2014B,372837,F,North Western Region,A Level or Equivalent,70-80%,0-35,0,30,N,Fail
+GGG,2014B,441791,M,London Region,Lower Than A Level,50-60%,35-55,0,30,N,Pass
+GGG,2014B,480086,F,South West Region,Lower Than A Level,40-50%,0-35,0,30,N,Pass
+GGG,2014B,486279,M,South West Region,Lower Than A Level,30-40%,0-35,0,30,N,Distinction
+GGG,2014B,491474,M,South West Region,Lower Than A Level,60-70%,0-35,0,30,N,Fail
+GGG,2014B,521644,F,London Region,HE Qualification,20-30%,35-55,0,30,N,Distinction
+GGG,2014B,543910,F,South Region,Lower Than A Level,90-100%,0-35,0,30,N,Pass
+GGG,2014B,550515,F,East Midlands Region,Lower Than A Level,10-20,0-35,0,30,N,Pass
+GGG,2014B,588031,M,South West Region,Lower Than A Level,0-10%,0-35,1,60,N,Pass
+GGG,2014B,596513,F,Yorkshire Region,Lower Than A Level,0-10%,0-35,1,60,N,Pass
+GGG,2014B,604482,M,North Region,Lower Than A Level,10-20,35-55,1,60,N,Fail
+GGG,2014B,604504,M,West Midlands Region,No Formal quals,0-10%,0-35,0,30,N,Distinction
+GGG,2014B,607547,F,West Midlands Region,Lower Than A Level,60-70%,35-55,1,60,N,Pass
+GGG,2014B,608221,F,North Region,Lower Than A Level,0-10%,0-35,0,30,N,Fail
+GGG,2014B,611534,F,London Region,Lower Than A Level,20-30%,35-55,1,60,N,Fail
+GGG,2014B,611612,F,West Midlands Region,Lower Than A Level,30-40%,0-35,0,60,N,Pass
+GGG,2014B,614233,F,North Western Region,Lower Than A Level,20-30%,35-55,0,30,N,Fail
+GGG,2014B,614262,F,London Region,Lower Than A Level,10-20,0-35,0,30,N,Withdrawn
+GGG,2014B,617114,F,Yorkshire Region,A Level or Equivalent,20-30%,0-35,0,30,Y,Fail
+GGG,2014B,617238,F,South West Region,Lower Than A Level,40-50%,35-55,0,30,N,Fail
+GGG,2014B,618887,M,South East Region,A Level or Equivalent,60-70%,35-55,0,30,Y,Pass
+GGG,2014B,620522,M,North Western Region,Lower Than A Level,10-20,35-55,0,30,N,Pass
+GGG,2014B,622166,F,South Region,Lower Than A Level,50-60%,35-55,0,150,N,Pass
+GGG,2014B,622352,F,Yorkshire Region,Lower Than A Level,90-100%,0-35,0,30,N,Pass
+GGG,2014B,622356,F,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,30,N,Fail
+GGG,2014B,623010,F,South Region,A Level or Equivalent,90-100%,35-55,0,30,N,Pass
+GGG,2014B,629813,F,East Anglian Region,Lower Than A Level,40-50%,0-35,0,30,N,Fail
+GGG,2014B,629820,M,South West Region,A Level or Equivalent,40-50%,0-35,0,30,N,Distinction
+GGG,2014B,630571,F,London Region,Lower Than A Level,20-30%,0-35,0,30,N,Withdrawn
+GGG,2014B,630834,F,West Midlands Region,A Level or Equivalent,80-90%,35-55,0,30,N,Pass
+GGG,2014B,632558,F,South East Region,Lower Than A Level,50-60%,35-55,0,30,N,Fail
+GGG,2014B,632559,F,London Region,A Level or Equivalent,20-30%,35-55,0,30,N,Pass
+GGG,2014B,632640,F,South West Region,Lower Than A Level,90-100%,35-55,0,30,N,Pass
+GGG,2014B,633429,M,East Midlands Region,Lower Than A Level,70-80%,35-55,0,30,N,Pass
+GGG,2014B,634027,M,Yorkshire Region,A Level or Equivalent,10-20,35-55,0,30,N,Pass
+GGG,2014B,634076,F,East Anglian Region,HE Qualification,80-90%,35-55,0,30,N,Distinction
+GGG,2014B,634444,F,London Region,Lower Than A Level,0-10%,0-35,0,30,N,Fail
+GGG,2014J,198167,F,East Anglian Region,A Level or Equivalent,20-30%,35-55,0,30,N,Pass
+GGG,2014J,386180,F,East Anglian Region,Lower Than A Level,40-50%,0-35,0,30,N,Pass
+GGG,2014J,470187,F,East Midlands Region,Lower Than A Level,60-70%,0-35,0,30,N,Pass
+GGG,2014J,569672,M,East Anglian Region,Lower Than A Level,80-90%,55<=,0,30,N,Pass
+GGG,2014J,602360,F,Yorkshire Region,A Level or Equivalent,0-10%,0-35,2,30,N,Fail
+GGG,2014J,610302,F,South Region,Lower Than A Level,40-50%,35-55,0,90,N,Distinction
+GGG,2014J,623475,F,East Anglian Region,Lower Than A Level,80-90%,0-35,0,30,Y,Pass
+GGG,2014J,633060,F,East Anglian Region,Lower Than A Level,50-60%,0-35,0,30,Y,Pass
+GGG,2014J,637476,F,East Anglian Region,A Level or Equivalent,30-40%,35-55,0,30,N,Fail
+GGG,2014J,641452,F,South Region,Lower Than A Level,20-30%,0-35,0,30,N,Fail
+GGG,2014J,646401,F,London Region,A Level or Equivalent,30-40%,0-35,0,30,N,Withdrawn
+GGG,2014J,647102,F,London Region,A Level or Equivalent,50-60%,0-35,0,30,N,Distinction
+GGG,2014J,648522,F,West Midlands Region,Lower Than A Level,10-20,0-35,0,30,N,Pass
+GGG,2014J,649206,M,East Midlands Region,Lower Than A Level,40-50%,0-35,0,30,N,Distinction
+GGG,2014J,650388,F,East Anglian Region,Lower Than A Level,10-20,0-35,0,30,N,Fail
+GGG,2014J,652281,F,South West Region,Lower Than A Level,90-100%,35-55,0,30,N,Pass
+GGG,2014J,652435,M,East Midlands Region,A Level or Equivalent,30-40%,0-35,0,30,N,Distinction
+GGG,2014J,655954,M,London Region,A Level or Equivalent,80-90%,35-55,0,30,Y,Distinction
+GGG,2014J,657351,F,East Anglian Region,Lower Than A Level,30-40%,35-55,0,30,N,Withdrawn
+GGG,2014J,674766,F,East Anglian Region,Lower Than A Level,0-10%,0-35,0,30,N,Fail
+GGG,2014J,675629,F,East Anglian Region,Lower Than A Level,50-60%,35-55,0,30,N,Fail
+GGG,2014J,675888,F,Wales,A Level or Equivalent,60-70%,0-35,0,30,N,Fail
+GGG,2014J,676742,F,London Region,No Formal quals,20-30%,0-35,0,60,N,Withdrawn
+GGG,2014J,685282,F,London Region,Lower Than A Level,0-10%,0-35,0,30,N,Fail
+GGG,2014J,685436,F,Wales,Lower Than A Level,0-10%,35-55,0,30,Y,Pass
+GGG,2014J,686267,F,South West Region,A Level or Equivalent,30-40%,0-35,0,30,N,Pass
+GGG,2014J,686309,F,South Region,Lower Than A Level,60-70%,0-35,0,90,N,Fail
+GGG,2014J,687586,M,North Western Region,Lower Than A Level,40-50%,0-35,0,30,N,Fail
+GGG,2014J,687780,F,Yorkshire Region,Lower Than A Level,70-80%,0-35,0,30,N,Pass
+GGG,2014J,688379,F,Scotland,Lower Than A Level,60-70%,0-35,0,30,N,Pass
+GGG,2014J,689371,F,East Midlands Region,Lower Than A Level,30-40%,0-35,0,30,N,Distinction
+GGG,2014J,689636,F,Scotland,Lower Than A Level,60-70%,0-35,0,30,N,Pass
+GGG,2014J,690556,F,South East Region,Lower Than A Level,70-80%,35-55,0,30,N,Fail
+GGG,2014J,691281,F,London Region,A Level or Equivalent,70-80%,35-55,0,30,N,Fail
+GGG,2014J,695509,M,Wales,HE Qualification,70-80%,35-55,0,30,N,Pass
+GGG,2014J,696711,F,Wales,A Level or Equivalent,40-50%,0-35,0,30,N,Fail
+GGG,2014J,698548,M,South East Region,HE Qualification,30-40%,35-55,0,30,N,Distinction
+GGG,2014J,699461,F,London Region,Lower Than A Level,40-50%,35-55,0,30,N,Pass
+GGG,2014J,1405453,F,London Region,A Level or Equivalent,10-20,35-55,0,30,N,Distinction
+GGG,2014J,2475886,F,East Anglian Region,Lower Than A Level,40-50%,35-55,0,90,N,Fail

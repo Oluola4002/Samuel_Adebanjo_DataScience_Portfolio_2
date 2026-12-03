@@ -45,3 +45,7 @@ ENV/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Test & oversized raw data (>100 MB GitHub limit)
+.pytest_cache/
+Capstone_Project_Course_Completion_Funnel_Analysis/Dataset/studentVle.csv
