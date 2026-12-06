@@ -1,0 +1,8 @@
+[project]
+name = "course-completion-funnel-analysis"
+version = "0.1.0"
+description = "Course Completion Funnel Analysis & Hybrid AI Funnel Assistant web dashboard"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.0.0",
+]

@@ -1,0 +1,10 @@
+requirements.txt
+Dataset/
+sample_data/
+artifacts/
+notebooks/
+reports/notebook/
+tests/
+.pytest_cache/
+__pycache__/
+*.pyc
