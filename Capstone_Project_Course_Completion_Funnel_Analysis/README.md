@@ -1,4 +1,13 @@
-# Course Completion Funnel Analysis & Hybrid AI Funnel Assistant
+# 🎯 Course Completion Funnel Analysis & Hybrid AI Funnel Assistant
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Funnel%20Charts-11557C?style=flat-square)
+![Pytest](https://img.shields.io/badge/Pytest-11%20Passed-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Dataset](https://img.shields.io/badge/Dataset-OULAD%2032.5k-16A34A?style=flat-square)
+![AI%20Assistant](https://img.shields.io/badge/AI%20Funnel%20Assistant-Hybrid%20Rule%20%2B%20API-7C3AED?style=flat-square)
 
 **Capstone Project 8 — Online Course Retention & Funnel Diagnostics**  
 **Dataset:** Open University Learning Analytics Dataset (OULAD) + Lightweight Stratified Sample (`sample_data/`)  
