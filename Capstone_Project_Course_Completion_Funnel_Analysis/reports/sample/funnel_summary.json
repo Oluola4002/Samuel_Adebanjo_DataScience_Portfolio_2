@@ -110,6 +110,118 @@
       "drop_off_pct_of_prev": 0.162
     }
   ],
+  "sensitivity": [
+    {
+      "specification": "Baseline (Active at Start + Normalized % + Gated)",
+      "cohort_scope": "active_at_start",
+      "window_mode": "normalized_pct",
+      "monotonic_gating": true,
+      "denominator_n": 815,
+      "enrolled_rate": 100.0,
+      "activated_rate": 94.97,
+      "early_engaged_rate": 82.21,
+      "mid_retained_rate": 68.34,
+      "late_retained_rate": 61.35,
+      "completed_rate": 51.41
+    },
+    {
+      "specification": "All Registered Denominator (Includes Pre-Start Drops)",
+      "cohort_scope": "all_registered",
+      "window_mode": "normalized_pct",
+      "monotonic_gating": true,
+      "denominator_n": 880,
+      "enrolled_rate": 100.0,
+      "activated_rate": 87.95,
+      "early_engaged_rate": 76.14,
+      "mid_retained_rate": 63.3,
+      "late_retained_rate": 56.82,
+      "completed_rate": 47.61
+    },
+    {
+      "specification": "Fixed Calendar-Day Windows (Day 14/75/115/180)",
+      "cohort_scope": "active_at_start",
+      "window_mode": "calendar_days",
+      "monotonic_gating": true,
+      "denominator_n": 815,
+      "enrolled_rate": 100.0,
+      "activated_rate": 93.25,
+      "early_engaged_rate": 81.47,
+      "mid_retained_rate": 68.71,
+      "late_retained_rate": 60.98,
+      "completed_rate": 51.17
+    },
+    {
+      "specification": "Ungated Milestones (Allows Out-of-Order / Banked)",
+      "cohort_scope": "active_at_start",
+      "window_mode": "normalized_pct",
+      "monotonic_gating": false,
+      "denominator_n": 815,
+      "enrolled_rate": 100.0,
+      "activated_rate": 94.97,
+      "early_engaged_rate": 83.07,
+      "mid_retained_rate": 72.64,
+      "late_retained_rate": 64.42,
+      "completed_rate": 53.01
+    }
+  ],
+  "vle_activity_lift": [
+    {
+      "activity_type": "oucontent",
+      "completer_mean_clicks": 584.37,
+      "early_dropout_mean_clicks": 82.29,
+      "completer_usage_rate": 0.9785,
+      "early_dropout_usage_rate": 0.7713,
+      "click_lift_ratio": 7.1
+    },
+    {
+      "activity_type": "forumng",
+      "completer_mean_clicks": 417.98,
+      "early_dropout_mean_clicks": 60.59,
+      "completer_usage_rate": 0.9714,
+      "early_dropout_usage_rate": 0.6705,
+      "click_lift_ratio": 6.9
+    },
+    {
+      "activity_type": "quiz",
+      "completer_mean_clicks": 260.51,
+      "early_dropout_mean_clicks": 38.86,
+      "completer_usage_rate": 0.7041,
+      "early_dropout_usage_rate": 0.4535,
+      "click_lift_ratio": 6.7
+    },
+    {
+      "activity_type": "homepage",
+      "completer_mean_clicks": 364.89,
+      "early_dropout_mean_clicks": 57.59,
+      "completer_usage_rate": 1.0,
+      "early_dropout_usage_rate": 0.8992,
+      "click_lift_ratio": 6.34
+    },
+    {
+      "activity_type": "url",
+      "completer_mean_clicks": 32.1,
+      "early_dropout_mean_clicks": 5.24,
+      "completer_usage_rate": 0.8138,
+      "early_dropout_usage_rate": 0.5736,
+      "click_lift_ratio": 6.13
+    },
+    {
+      "activity_type": "resource",
+      "completer_mean_clicks": 50.72,
+      "early_dropout_mean_clicks": 9.94,
+      "completer_usage_rate": 0.9952,
+      "early_dropout_usage_rate": 0.7287,
+      "click_lift_ratio": 5.1
+    },
+    {
+      "activity_type": "subpage",
+      "completer_mean_clicks": 150.23,
+      "early_dropout_mean_clicks": 30.84,
+      "completer_usage_rate": 1.0,
+      "early_dropout_usage_rate": 0.814,
+      "click_lift_ratio": 4.87
+    }
+  ],
   "module_segments": [
     {
       "segment_dimension": "code_module",

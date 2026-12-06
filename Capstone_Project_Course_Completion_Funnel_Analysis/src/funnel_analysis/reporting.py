@@ -462,6 +462,12 @@ def generate_full_report(
         },
         "audit": audit.to_dict(),
         "stages": [s.to_dict() for s in stages],
+        "sensitivity": sensitivity_df.to_dict(orient="records")
+        if not sensitivity_df.empty
+        else [],
+        "vle_activity_lift": activity_lift_df.to_dict(orient="records")
+        if not activity_lift_df.empty
+        else [],
         "module_segments": [m.to_dict() for m in module_segments],
         "intake_segments": [i.to_dict() for i in intake_segments],
         "education_segments": [e.to_dict() for e in edu_segments],

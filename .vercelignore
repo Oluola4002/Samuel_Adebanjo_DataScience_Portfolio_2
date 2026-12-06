@@ -1,0 +1,17 @@
+# Keep Vercel serverless deployment minimal and fast (<5 MB)
+requirements.txt
+Capstone_Project_Course_Completion_Funnel_Analysis/requirements.txt
+Capstone_Project_Course_Completion_Funnel_Analysis/Dataset/
+Capstone_Project_Course_Completion_Funnel_Analysis/sample_data/
+Capstone_Project_Course_Completion_Funnel_Analysis/artifacts/
+Capstone_Project_Course_Completion_Funnel_Analysis/notebooks/
+Capstone_Project_Course_Completion_Funnel_Analysis/reports/notebook/
+Capstone_Project_Course_Completion_Funnel_Analysis/tests/
+Module_02_Exploratory_Data_Analysis/
+Module_03_Data_Visualization/
+assets/
+Data_Visualization.ipynb
+Exploratory_Data_Analysis_&_Statistical_Modeling_of_the_Iris_Dataset.ipynb
+.pytest_cache/
+__pycache__/
+*.pyc
