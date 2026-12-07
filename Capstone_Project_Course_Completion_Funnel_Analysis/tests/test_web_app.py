@@ -22,6 +22,8 @@ def test_web_routes_and_api() -> None:
     home = client.get("/")
     assert home.status_code == 200
     assert b"Course Completion Funnel Analysis" in home.data
+    assert b'font-family: "Times New Roman", Times, serif;' in home.data
+    assert b"button, input, select, textarea { font-family: inherit; }" in home.data
 
     for ds in ("full", "sample"):
         summary = client.get(f"/api/summary?dataset={ds}")

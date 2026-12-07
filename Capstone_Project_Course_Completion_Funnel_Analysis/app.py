@@ -58,11 +58,12 @@ HTML_TEMPLATE = """<!doctype html>
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: "Times New Roman", Times, serif;
       background: linear-gradient(180deg, #0b1220 0%, #0f172a 100%);
       color: var(--text);
       line-height: 1.5;
     }
+    button, input, select, textarea { font-family: inherit; }
     .container { max-width: 1200px; margin: 0 auto; padding: 28px 20px 60px; }
     header {
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
