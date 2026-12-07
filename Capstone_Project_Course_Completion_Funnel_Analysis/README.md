@@ -5,7 +5,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Funnel%20Charts-11557C?style=flat-square)
-![Pytest](https://img.shields.io/badge/Pytest-11%20Passed-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-12%20Passed-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Dataset](https://img.shields.io/badge/Dataset-OULAD%2032.5k-16A34A?style=flat-square)
 ![AI%20Assistant](https://img.shields.io/badge/AI%20Funnel%20Assistant-Hybrid%20Rule%20%2B%20API-7C3AED?style=flat-square)
 
@@ -142,6 +142,8 @@ python Capstone_Project_Course_Completion_Funnel_Analysis/scripts/run_demo.py --
 ```bash
 jupyter notebook Capstone_Project_Course_Completion_Funnel_Analysis/notebooks/course_completion_funnel_analysis.ipynb
 ```
+
+The notebook analyzes all **32,593 OULAD learner-course enrollments**. It rebuilds from the raw `Dataset/` tables when `studentVle.csv` is available; otherwise, it uses the checked-in full-data cache so the analysis can run after cloning without downloading the 453 MB clickstream file. The standardized-event preview in Section 1 intentionally uses the 880-enrollment `sample_data/`; the funnel, segmentation, and report use the full dataset. A rendered copy is available at [course_completion_funnel_analysis.html](notebooks/course_completion_funnel_analysis.html).
 
 ### Run Automated Tests
 ```bash
